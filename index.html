@@ -118,6 +118,10 @@ footer{margin-top:20px;color:var(--muted);font-size:12px;line-height:1.6;border-
 .recx{margin:6px 4px 0 0}
 .rec .ask{flex-basis:100%}
 .help p{margin:0 0 8px;font-size:15px}.help ul{margin:0 0 8px;padding-left:20px;font-size:15px}.help li{margin-bottom:4px}
+.inst{border:2px solid var(--indigo);background:var(--win);border-radius:12px;padding:12px 14px;margin:0 0 14px}
+.instT{font-size:19px;font-weight:800;line-height:1.35;color:var(--ink)}
+.instS{font-size:14px;color:var(--muted);margin-top:4px}
+.inst ol{margin:8px 0 0;padding-left:22px;font-size:16px}.inst li{margin:3px 0}
 .topbar{display:flex;gap:8px;align-items:center;margin-bottom:12px}
 .topbar .sp{flex:1}
 .meta input[type=date]{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 8px;font-size:16px}
@@ -152,7 +156,9 @@ newInd:'＋ 個人戦',newTeam:'＋ 団体戦',recs:'記録',noRecs:'記録は�
 recName:'名前',recPh:'例：12月の練習試合',recDate:'日付',defName:'練習試合',delRec:'削除',delRecQ:'この記録を削除しますか？元に戻せません。',
 nMatch:(n,d)=>`${n}試合（終了 ${d}）`,shareQ:'どの形で共有しますか？',pdf:'PDF',img:'画像',making:'作成中…',
 fbT:'共有ファイルの確認',fbImg:'この画面では、共有のメニューを開けません。画像を長押しすると保存できます。',fbPdf:'この画面では、PDFの共有とダウンロードができません。公開版（ホーム画面に追加したもの）では、iPhoneの共有メニューが開きます。下は同じ内容の画像です。',
-madeBy:'Ippon Score（剣道スコア） ・ © 2026 Ippon Labs',helpBtn:'？ 使い方',swap:'⇄ 赤と白を入れ替える',copyT:'＋ 同じオーダーでもう1試合',swapped:'赤と白を入れ替えました',ver:v=>`版 ${v}`,autoSave:'✓ 自動で保存されます',helpClose:'← 戻る',bkT:'バックアップ',bkHint:'記録はこのスマホの中だけにあります。機種変更の前や、念のための保存に、すべての記録を1つのファイルに書き出せます。',bkOut:'すべての記録を書き出す',bkIn:'ファイルから読み込む',bkNone:'書き出す記録がありません。',bkDone:(a,b)=>`${a}件の記録を読み込みました。`+(b?`（${b}件はすでにあったので、そのままにしました）`:''),bkErr:'読み込めませんでした。Ippon Scoreで書き出したファイルを選んでください。',bkFb:'この画面ではファイルを保存できません。公開版（ホーム画面に追加したもの）で使ってください。',fbLink:'ご意見・不具合の連絡',offOk:'✓ この端末では、電波がなくても使えます',offIos:'このブラウザでは、電波がないと開けません。Safariから追加してください。',offWait:'オフラインの準備中です。ネットにつないだまま、しばらく開いておいてください。',instT:'ホーム画面に追加して使ってください',instB:'追加すると、電波がなくても使え、記録も消えにくくなります。<br>iPhone：<b>Safari</b>で開き、共有ボタン（□に↑）→「ホーム画面に追加」<br>Android：Chromeのメニュー（︙）→「ホーム画面に追加」',instIosOther:'iPhoneでは、<b>Safari</b>から追加したアイコンだけが電波のない場所でも開けます。ChromeなどSafari以外のブラウザから追加したアイコンは、電波がないと開けません。このページをSafariで開き直してから追加してください。',saveErr:'記録を保存できませんでした。容量がいっぱいの可能性があります。古い記録を共有で保存してから、削除してください。',
+madeBy:'Ippon Score（剣道スコア） ・ © 2026 Ippon Labs',helpBtn:'？ 使い方',inT:'ホーム画面に追加すると、アプリのように使えます',inS:'電波がなくても使えて、記録も消えにくくなります。',inStepsI:['画面の下（iPadは上）の共有ボタン <b>□↑</b> を押す','<b>「ホーム画面に追加」</b>を押す'],inStepsA:['右上のメニュー <b>︙</b> を押す','<b>「ホーム画面に追加」</b>（または「アプリをインストール」）を押す'],
+iaT:'LINEなどのアプリの中で開いています',iaS:'このままではホーム画面に追加できません。ブラウザで開き直してください。',iaStepsI:['画面の右下（または右上）の <b>共有ボタン</b> か <b>…</b> を押す','<b>「Safariで開く」</b>を押す','開いたSafariで、ホーム画面に追加する'],iaStepsA:['画面の右上の <b>︙</b> を押す','<b>「ブラウザで開く」</b>（または「Chromeで開く」）を押す','開いたChromeで、ホーム画面に追加する'],
+ioT:'iPhoneでは、Safariで開いてください',ioS:'ChromeなどSafari以外から追加したアイコンは、電波がないと開けません。',ioSteps:['このページのアドレスをコピーする','<b>Safari</b>を開いて、アドレスを貼り付けて開く','Safariの共有ボタン <b>□↑</b> →「ホーム画面に追加」'],swap:'⇄ 赤と白を入れ替える',copyT:'＋ 同じオーダーでもう1試合',swapped:'赤と白を入れ替えました',ver:v=>`版 ${v}`,autoSave:'✓ 自動で保存されます',helpClose:'← 戻る',bkT:'バックアップ',bkHint:'記録はこのスマホの中だけにあります。機種変更の前や、念のための保存に、すべての記録を1つのファイルに書き出せます。',bkOut:'すべての記録を書き出す',bkIn:'ファイルから読み込む',bkNone:'書き出す記録がありません。',bkDone:(a,b)=>`${a}件の記録を読み込みました。`+(b?`（${b}件はすでにあったので、そのままにしました）`:''),bkErr:'読み込めませんでした。Ippon Scoreで書き出したファイルを選んでください。',bkFb:'この画面ではファイルを保存できません。公開版（ホーム画面に追加したもの）で使ってください。',fbLink:'ご意見・不具合の連絡',offOk:'✓ この端末では、電波がなくても使えます',offIos:'このブラウザでは、電波がないと開けません。Safariから追加してください。',offWait:'オフラインの準備中です。ネットにつないだまま、しばらく開いておいてください。',instT:'ホーム画面に追加して使ってください',instB:'追加すると、電波がなくても使え、記録も消えにくくなります。<br>iPhone：<b>Safari</b>で開き、共有ボタン（□に↑）→「ホーム画面に追加」<br>Android：Chromeのメニュー（︙）→「ホーム画面に追加」',instIosOther:'iPhoneでは、<b>Safari</b>から追加したアイコンだけが電波のない場所でも開けます。ChromeなどSafari以外のブラウザから追加したアイコンは、電波がないと開けません。このページをSafariで開き直してから追加してください。',saveErr:'記録を保存できませんでした。容量がいっぱいの可能性があります。古い記録を共有で保存してから、削除してください。',
 foot:'無料・現状のまま提供・個別のサポートはありません。データはこの端末の中だけに保存されます。ブラウザの履歴を消すと消える場合があるので、大事な結果は共有ボタンで保存してください。<br>Ippon Score ・ © 2026 Ippon Labs<br>大会の運営に使えるアプリも準備中です。'},
 en:{h1:'Ippon Score',sub:'Kendo Scorekeeper · Ippon Labs',ind:'Individual',team:'Team',red:'Red',white:'White',
 phR:'Red player',phW:'White player',teamR:'Red team',teamW:'White team',noName:'(no name)',mk:{M:'M',K:'K',D:'D',T:'T',H:'H'},foul:'Hansoku',wbf:'Forfeit',
@@ -169,7 +175,9 @@ newInd:'+ Individual',newTeam:'+ Team',recs:'Records',noRecs:'No records yet. Cr
 recName:'Name',recPh:'e.g. December practice matches',recDate:'Date',defName:'Practice',delRec:'Delete',delRecQ:'Delete this record? This cannot be undone.',
 nMatch:(n,d)=>`${n} matches (${d} done)`,shareQ:'Share as',pdf:'PDF',img:'Image',making:'Making…',
 fbT:'Shared file preview',fbImg:'The share menu cannot open on this screen. Press and hold the image to save it.',fbPdf:'PDF sharing and downloads do not work on this screen. In the published app (added to the Home Screen), the iPhone share menu opens. Below is the same content as an image.',
-madeBy:'Ippon Score – Kendo Scorekeeper · © 2026 Ippon Labs',helpBtn:'? Help',swap:'⇄ Swap red and white',copyT:'+ Rematch with same order',swapped:'Swapped red and white',ver:v=>`Version ${v}`,autoSave:'✓ Saved automatically',helpClose:'← Back',bkT:'Backup',bkHint:'Records live only on this phone. Before changing phones, or just to be safe, you can save all records to one file.',bkOut:'Save all records to a file',bkIn:'Load from a file',bkNone:'There are no records to save.',bkDone:(a,b)=>`Loaded ${a} record(s).`+(b?` (${b} already existed and were kept as they are.)`:''),bkErr:'Could not load. Choose a file saved from Ippon Score.',bkFb:'Files cannot be saved on this screen. Use the published app (added to the Home Screen).',fbLink:'Feedback / report a problem',offOk:'✓ Ready to use without a signal on this device',offIos:'This browser cannot open the app without a signal. Add it from Safari.',offWait:'Getting ready for offline use. Keep this open with a connection for a moment.',instT:'Add this app to your Home Screen',instB:'It then works without a signal, and your records are less likely to be erased.<br>iPhone: open in <b>Safari</b>, then Share button (□ with ↑) → "Add to Home Screen"<br>Android: Chrome menu (⋮) → "Add to Home screen"',instIosOther:'On iPhone, only icons added from <b>Safari</b> open without a signal. Icons added from Chrome or other browsers need a connection. Please open this page in Safari, then add it.',saveErr:'Could not save. Storage may be full. Share old records to keep them, then delete them.',
+madeBy:'Ippon Score – Kendo Scorekeeper · © 2026 Ippon Labs',helpBtn:'? Help',inT:'Add to your Home Screen to use it like an app',inS:'It then works without a signal, and your records are less likely to be erased.',inStepsI:['Tap the Share button <b>□↑</b> at the bottom (top on iPad)','Tap <b>"Add to Home Screen"</b>'],inStepsA:['Tap the menu <b>⋮</b> at the top right','Tap <b>"Add to Home screen"</b> (or "Install app")'],
+iaT:'You opened this inside an app such as LINE',iaS:'It cannot be added to the Home Screen from here. Please open it in your browser.',iaStepsI:['Tap the <b>Share</b> button or <b>…</b> at the bottom (or top) right','Tap <b>"Open in Safari"</b>','In Safari, add it to the Home Screen'],iaStepsA:['Tap <b>⋮</b> at the top right','Tap <b>"Open in browser"</b> (or "Open in Chrome")','In Chrome, add it to the Home screen'],
+ioT:'On iPhone, please open this in Safari',ioS:'Icons added from Chrome or other browsers cannot open without a signal.',ioSteps:['Copy this page’s address','Open <b>Safari</b> and paste the address','Safari Share button <b>□↑</b> → "Add to Home Screen"'],swap:'⇄ Swap red and white',copyT:'+ Rematch with same order',swapped:'Swapped red and white',ver:v=>`Version ${v}`,autoSave:'✓ Saved automatically',helpClose:'← Back',bkT:'Backup',bkHint:'Records live only on this phone. Before changing phones, or just to be safe, you can save all records to one file.',bkOut:'Save all records to a file',bkIn:'Load from a file',bkNone:'There are no records to save.',bkDone:(a,b)=>`Loaded ${a} record(s).`+(b?` (${b} already existed and were kept as they are.)`:''),bkErr:'Could not load. Choose a file saved from Ippon Score.',bkFb:'Files cannot be saved on this screen. Use the published app (added to the Home Screen).',fbLink:'Feedback / report a problem',offOk:'✓ Ready to use without a signal on this device',offIos:'This browser cannot open the app without a signal. Add it from Safari.',offWait:'Getting ready for offline use. Keep this open with a connection for a moment.',instT:'Add this app to your Home Screen',instB:'It then works without a signal, and your records are less likely to be erased.<br>iPhone: open in <b>Safari</b>, then Share button (□ with ↑) → "Add to Home Screen"<br>Android: Chrome menu (⋮) → "Add to Home screen"',instIosOther:'On iPhone, only icons added from <b>Safari</b> open without a signal. Icons added from Chrome or other browsers need a connection. Please open this page in Safari, then add it.',saveErr:'Could not save. Storage may be full. Share old records to keep them, then delete them.',
 foot:'Free, provided as is, no individual support. Data stays on this device only and may be lost if you clear browser history, so save important results with the Share button.<br>Ippon Score · © 2026 Ippon Labs<br>A tournament management app is coming soon.'}
 };
 const KEY='kendoScoreLite3';
@@ -180,7 +188,7 @@ const newTeam=n=>({n,names:['',''],mem:[[],[]],bouts:Array.from({length:n},nb),r
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');};
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 let S=null,clr=null,shareAsk=false,busy=false,bkMsg='';
-const APP_VERSION='1.0';
+const APP_VERSION='1.1';
 const FEEDBACK_URL='https://forms.gle/UZHUembhzqxV7STN8'; // Googleフォームなどのアドレスを入れると、画面の下に「ご意見」のリンクが出る
 try{S=JSON.parse(localStorage.getItem(KEY));}catch(e){}
 if(!S||!S.recs){
@@ -200,7 +208,13 @@ S.recs=S.recs.filter(r=>r.id===S.cur||!recEmpty(r));
 if(!S.recs.find(r=>r.id===S.cur))S.cur=null;
 let saveErr=false;
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));if(saveErr){saveErr=false;const e=$('#serr');if(e)e.remove();}}catch(e){if(!saveErr){saveErr=true;const d=document.createElement('div');d.id='serr';d.className='ask';d.style.margin='0 0 12px';d.textContent=t('saveErr');$('#main').before(d);}}}
-const iosOther=()=>/iP(hone|ad|od)/.test(navigator.userAgent)&&/CriOS|FxiOS|EdgiOS|OPiOS|GSA\//.test(navigator.userAgent);
+const UA=navigator.userAgent;
+const isIOS=()=>/iP(hone|ad|od)/.test(UA)||(/Macintosh/.test(UA)&&navigator.maxTouchPoints>1);
+const isAndroid=()=>/Android/.test(UA);
+const inApp=()=>/ Line\/|FBAN|FBAV|FB_IAB|Instagram|Twitter|MicroMessenger|KAKAOTALK/i.test(UA);
+const iosOther=()=>isIOS()&&!inApp()&&/CriOS|FxiOS|EdgiOS|OPiOS|GSA\//.test(UA);
+/* LINEで共有するときの「?openExternalBrowser=1」などは、開いたあとアドレスから消す */
+try{if(location.search){history.replaceState(null,'',location.pathname+location.hash);}}catch(e){}
 const standalone=()=>{try{return matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;}catch(e){return false;}};
 const t=k=>TX[S.lang][k];
 const R=()=>S.recs.find(r=>r.id===S.cur);
@@ -293,9 +307,20 @@ function recSummary(r){
   if(r.kind==='team'){const T=r.team,c=teamCalc(T);return `${T.names[0]||t('teamR')} ${c.w[0]} – ${c.w[1]} ${T.names[1]||t('teamW')}`+(c.st==='done'?` ・ ${c.win===0?t('winR'):t('winW')}`:'');}
   return t('nMatch')(r.inds.length,r.inds.filter(b=>res(b,2)).length);
 }
+
+function installBox(){
+  if(standalone())return '';
+  const box=(title,sub,steps,closable)=>`<div class="inst"><div class="instT">${title}</div>${sub?`<div class="instS">${sub}</div>`:''}${steps?`<ol>${steps.map(x=>`<li>${x}</li>`).join('')}</ol>`:''}${closable?`<div class="ctl" style="margin-top:6px"><button class="btn sm" type="button" data-a="instHide" style="flex:0 1 auto">${t('close')}</button></div>`:''}</div>`;
+  if(inApp())return box(t('iaT'),t('iaS'),isAndroid()?t('iaStepsA'):t('iaStepsI'),false);
+  if(iosOther())return box(t('ioT'),t('ioS'),t('ioSteps'),false);
+  if(S.hideInstall)return '';
+  if(isIOS())return box(t('inT'),t('inS'),t('inStepsI'),true);
+  if(isAndroid())return box(t('inT'),t('inS'),t('inStepsA'),true);
+  return '';
+}
 function renderHome(){
   const list=S.recs.slice().sort((a,b)=>(b.date||'').localeCompare(a.date||'')||b.created-a.created);
-  const inst=iosOther()?`<div class="ask" style="margin:0 0 12px"><b>${t('instT')}</b><div style="margin-top:4px">${t('instIosOther')}</div></div>`:!standalone()&&!S.hideInstall?`<div class="ask" style="margin:0 0 12px"><b>${t('instT')}</b><div style="margin-top:4px">${t('instB')}</div><div class="ctl"><button class="btn sm" type="button" data-a="instHide" style="flex:0 1 auto">${t('close')}</button></div></div>`:'';
+  const inst=installBox();
   $('#main').innerHTML=inst+`<div class="newg"><button class="btn pri bigbtn" type="button" data-a="new" data-k="ind">${t('newInd')}</button><button class="btn pri bigbtn" type="button" data-a="new" data-k="team">${t('newTeam')}</button></div>
 <h2 style="margin:18px 0 8px">${t('recs')}</h2>`+(list.length?list.map(r=>`<div class="rec"><button class="recb" type="button" data-a="go" data-k="${r.id}"><span class="rmeta"><span class="tag">${r.kind==='team'?t('team'):t('ind')}</span>${esc(r.date||'')}</span><b>${esc(r.name||t('defName'))}</b><span class="rsum">${esc(recSummary(r))}</span></button>
 ${clr==='rec:'+r.id?`<div class="ask">${t('delRecQ')}<div class="ctl"><button class="btn warn" type="button" data-a="recDel" data-k="${r.id}">${t('delRec')}</button><button class="btn" type="button" data-a="clrNo">${t('cNo')}</button></div></div>`:`<button class="btn sm recx" type="button" data-a="recAsk" data-k="${r.id}">${t('delRec')}</button>`}</div>`).join(''):`<p class="hint">${t('noRecs')}</p>`)
@@ -551,7 +576,7 @@ document.addEventListener('change',async e=>{if(e.target.id!=='bkFile')return;co
 render();
 // オフライン用（公開版でのみ働く。claude.ai の画面では何もしない）
 const offEl=document.createElement('div');offEl.className='hint';offEl.id='offst';$('#foot').after(offEl);
-function offMsg(ok){offEl.dataset.ok=ok?'1':'0';offEl.textContent=iosOther()?t('offIos'):(ok?t('offOk'):t('offWait'));}
+function offMsg(ok){offEl.dataset.ok=ok?'1':'0';offEl.textContent=(iosOther()||inApp())?t('offIos'):(ok?t('offOk'):t('offWait'));}
 try{if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')&&!/claude/.test(location.hostname)){
   offMsg(false);
   navigator.serviceWorker.register('sw.js').catch(()=>{});
