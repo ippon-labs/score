@@ -1,6 +1,6 @@
 // Ippon Score（剣道スコア）：オフラインで使うための保存（ファイルを変えたら版の番号を上げる）
 // 方針：保存してある画面をすぐに出し、裏でネットから新しい版を取ってきて次回に使う
-const CACHE = "ippon-score-v5";
+const CACHE = "ippon-score-v7";
 const CORE = ["./", "./index.html"];
 const EXTRA = ["./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-180.png"];
 
@@ -22,6 +22,20 @@ self.addEventListener("activate", e => {
   })());
 });
 
+// 画面を開いたとき：裏で最新の画面を取り（手元の写しを使わずに確認）、中身が変わっていれば画面に知らせる
+async function checkUpdate(cached) {
+  if (self.navigator && self.navigator.onLine === false) return;
+  try {
+    const res = await fetch("./index.html", { cache: "no-cache" });
+    if (!res.ok || res.redirected) return;
+    const [a, b] = await Promise.all([cached.text(), res.clone().text()]);
+    if (a === b) return;
+    const c = await caches.open(CACHE);
+    await c.put("./index.html", res.clone()); await c.put("./", res);
+    const list = await self.clients.matchAll({ type: "window" });
+    list.forEach(cl => cl.postMessage({ type: "updated" }));
+  } catch (e) {}
+}
 // ネットから取って保存する（失敗しても何もしない）
 function refresh(req, key) {
   // 電波がないと分かっているときは、ネットにつなごうとしない（iPhoneの「機内モードをオフに」の表示を減らす）
@@ -40,8 +54,8 @@ self.addEventListener("fetch", e => {
   // アプリを開くとき：保存してある画面をすぐ出す（電波の有無を待たない）
   if (req.mode === "navigate" && url.origin === location.origin) {
     e.respondWith((async () => {
-      const cached = (await caches.match(req, { ignoreSearch: true })) || (await caches.match("./index.html")) || (await caches.match("./"));
-      if (cached) { e.waitUntil(refresh(req, "./index.html")); return cached; }
+      const cached = (await caches.match("./index.html")) || (await caches.match("./"));
+      if (cached) { e.waitUntil(checkUpdate(cached.clone())); return cached; }
       const res = await refresh(req, "./index.html");
       return res || new Response("<h1>Offline</h1>", { headers: { "Content-Type": "text/html" } });
     })());

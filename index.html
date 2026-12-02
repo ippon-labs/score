@@ -190,7 +190,7 @@ const newTeam=n=>({n,names:['',''],mem:[[],[]],bouts:Array.from({length:n},nb),r
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');};
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 let S=null,clr=null,shareAsk=false,busy=false,bkMsg='';
-const APP_VERSION='1.6';
+const APP_VERSION='1.7';
 const FEEDBACK_URL='https://forms.gle/UZHUembhzqxV7STN8'; // Googleフォームなどのアドレスを入れると、画面の下に「ご意見」のリンクが出る
 try{S=JSON.parse(localStorage.getItem(KEY));}catch(e){}
 if(!S||!S.recs){
@@ -312,10 +312,10 @@ function recSummary(r){
 
 function installBox(){
   if(standalone())return '';
-  const box=(title,sub,steps,closable)=>`<div class="inst${closable?'':' must'}"><div class="instT">${title}</div>${sub?`<div class="instS">${sub}</div>`:''}${steps?`<ol>${steps.map(x=>`<li>${x}</li>`).join('')}</ol>`:''}${closable?`<div class="ctl" style="margin-top:6px"><button class="btn sm" type="button" data-a="instHide" style="flex:0 1 auto">${t('close')}</button></div>`:''}</div>`;
-  if(inApp())return box(t('iaT'),isAndroid()?t('iaS'):t('iaSi'),isAndroid()?t('iaStepsA'):t('iaStepsI'),false);
-  if(iosOther())return box(t('ioT'),t('ioS'),t('ioSteps'),false);
+  const box=(title,sub,steps,closable,must)=>`<div class="inst${must?' must':''}"><div class="instT">${title}</div>${sub?`<div class="instS">${sub}</div>`:''}${steps?`<ol>${steps.map(x=>`<li>${x}</li>`).join('')}</ol>`:''}${closable?`<div class="ctl" style="margin-top:6px"><button class="btn sm" type="button" data-a="instHide" style="flex:0 1 auto">${t('close')}</button></div>`:''}</div>`;
   if(S.hideInstall)return '';
+  if(inApp())return box(t('iaT'),isAndroid()?t('iaS'):t('iaSi'),isAndroid()?t('iaStepsA'):t('iaStepsI'),true,true);
+  if(iosOther())return box(t('ioT'),t('ioS'),t('ioSteps'),true,true);
   if(isIOS())return box(t('inT'),t('inS'),t('inStepsI'),true);
   if(isAndroid())return box(t('inT'),t('inS'),t('inStepsA'),true);
   return '';
@@ -581,7 +581,7 @@ const offEl=document.createElement('div');offEl.className='hint';offEl.id='offst
 function offMsg(ok){offEl.dataset.ok=ok?'1':'0';offEl.textContent=(iosOther()||inApp())?t('offIos'):(ok?t('offOk'):t('offWait'));}
 try{if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')&&!/claude/.test(location.hostname)){
   offMsg(false);
-  navigator.serviceWorker.register('sw.js').catch(()=>{});
+  navigator.serviceWorker.register('sw.js').then(r=>{try{r.update();}catch(e){}}).catch(()=>{});
   navigator.serviceWorker.addEventListener('message',e=>{if(!e.data||e.data.type!=='updated')return;
     if(!R()&&S.view!=='help'){location.reload();return;}
     if($('#updbar'))return;const d=document.createElement('div');d.id='updbar';d.className='ask';d.style.margin='0 0 12px';
