@@ -74,7 +74,7 @@ select{background:var(--bg);border:1px solid var(--line);border-radius:6px;paddi
 .bb{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
 .mb{min-height:44px;border-radius:6px;border:1px solid currentColor;background:transparent;font-weight:700;cursor:pointer;font-size:16px;padding:0}
 .rd .mb{color:var(--red)}.wh .mb{color:var(--ink)}
-.mb.w2{grid-column:span 2;font-size:13px}
+.mb.w2{grid-column:span 2;font-size:13px;line-height:1.05;white-space:normal;padding:2px 4px}
 .mb:disabled{opacity:.3;cursor:default}
 .ctl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
 .ctl .btn{flex:1 1 auto}
@@ -164,11 +164,11 @@ iaT:'LINEなどのアプリの中で開いています',iaSi:'<b>Safariで開い
 ioT:'一度だけ、Safariで開いてください',ioS:'<b>Safariで開いてホーム画面に追加すると、アプリのように使えます。</b>追加したあとはアイコンから開くだけなので、普段お使いのブラウザはそのままで大丈夫です。',ioSteps:['このページのアドレスをコピーする','<b>Safari</b>を開いて、アドレスを貼り付けて開く','Safariの共有ボタン <b><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></b> → 下にスクロール →「<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> ホーム画面に追加」'],swap:'⇄ 赤と白を入れ替える',copyT:'＋ 同じオーダーでもう1試合',swapped:'赤と白を入れ替えました',ver:v=>`版 ${v}`,autoSave:'✓ 自動で保存されます',helpClose:'← 戻る',bkT:'バックアップ',bkHint:'記録はこのスマホの中だけにあります。機種変更の前や、念のための保存に、すべての記録を1つのファイルに書き出せます。',bkOut:'すべての記録を書き出す',bkIn:'ファイルから読み込む',bkNone:'書き出す記録がありません。',bkDone:(a,b)=>`${a}件の記録を読み込みました。`+(b?`（${b}件はすでにあったので、そのままにしました）`:''),bkErr:'読み込めませんでした。Ippon Scoreで書き出したファイルを選んでください。',bkFb:'この画面ではファイルを保存できません。公開版（ホーム画面に追加したもの）で使ってください。',fbLink:'ご意見・不具合の連絡',offOk:'✓ この端末では、電波がなくても使えます',offIos:'このブラウザでは、電波がないと開けません。Safariから追加してください。',offWait:'オフラインの準備中です。ネットにつないだまま、しばらく開いておいてください。',instT:'ホーム画面に追加して使ってください',instB:'追加すると、電波がなくても使え、記録も消えにくくなります。<br>iPhone：<b>Safari</b>で開き、共有ボタン（□に↑）→「ホーム画面に追加」<br>Android：Chromeのメニュー（︙）→「ホーム画面に追加」',instIosOther:'iPhoneでは、<b>Safari</b>から追加したアイコンだけが電波のない場所でも開けます。ChromeなどSafari以外のブラウザから追加したアイコンは、電波がないと開けません。このページをSafariで開き直してから追加してください。',saveErr:'記録を保存できませんでした。容量がいっぱいの可能性があります。古い記録を共有で保存してから、削除してください。',
 foot:'無料・現状のまま提供・個別のサポートはありません。データはこの端末の中だけに保存されます。ブラウザの履歴を消すと消える場合があるので、大事な結果は共有ボタンで保存してください。<br>Ippon Score ・ © 2026 Ippon Labs<br>大会の運営に使えるアプリも準備中です。'},
 en:{h1:'Ippon Score',sub:'Kendo Scorekeeper · Ippon Labs',ind:'Individual',team:'Team',red:'Red',white:'White',
-phR:'Red player',phW:'White player',teamR:'Red team',teamW:'White team',noName:'(no name)',mk:{M:'M',K:'K',D:'D',T:'T',H:'H'},foul:'Hansoku',wbf:'Forfeit',
+phR:'Red player',phW:'White player',teamR:'Red team',teamW:'White team',noName:'(no name)',mk:{M:'M',K:'K',D:'D',T:'T',H:'H'},foul:'Hansoku',wbf:'Win by forfeit',
 end:'Time up',undo:'↶ Undo',edit:'Edit',input:'Enter',close:'Close',
 tieQ:'Ippon counts are equal. What next?',draw:'Draw',ext:'Extension',hantei:'Hantei',pickQ:'Choose the Hantei winner',winR:'Red wins',winW:'White wins',
 now:'Now',done:'Done',extNow:'Extension (next ippon wins)',
-rNihon:'2 ippon',rIppon:'1 ippon',rExt:'Extension',rHan:'Hantei',rWbf:'Forfeit (WBF)',rDraw:'Draw',winner:'Winner',
+rNihon:'2 ippon',rIppon:'1 ippon',rExt:'Extension',rHan:'Hantei',rWbf:'Win by forfeit',rDraw:'Draw',winner:'Winner',
 n:'Players',wins:'Wins',ip:'Ippon',rep:'Daihyo',repNeed:'Wins and ippon are equal. Play the Daihyo bout (one ippon).',sumT:'Team result',
 byW:'wins',byI:'ippon',byR:'Daihyo',teamWin:(c,b)=>`${c} team wins (by ${b})`,open:(d,n)=>`${d} of ${n} bouts done`,
 order:'Enter order (team and player names)',orderT:'Order (Sempo first)',teamName:'Team name',doneBtn:'Done',orderHint:'Changing the number changes the positions. Reducing it deletes the dropped bouts.',noOrder:'Before the bouts, use the button above to add team and player names.',
@@ -191,7 +191,7 @@ const newTeam=n=>({n,names:['',''],mem:[[],[]],bouts:Array.from({length:n},nb),r
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');};
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 let S=null,clr=null,shareAsk=false,busy=false,bkMsg='';
-const APP_VERSION='1.8';
+const APP_VERSION='1.9';
 const FEEDBACK_URL='https://forms.gle/UZHUembhzqxV7STN8'; // Googleフォームなどのアドレスを入れると、画面の下に「ご意見」のリンクが出る
 try{S=JSON.parse(localStorage.getItem(KEY));}catch(e){}
 if(!S||!S.recs){
@@ -248,7 +248,7 @@ function res(b,lim){const d=der(b.ev),c=[d.marks[0].length,d.marks[1].length];
   if(b.end==='draw')return{w:-1,m:'draw',c};
   if(b.end==='hantei'&&b.hw!=null)return{w:b.hw,m:'hantei',c};
   return null;}
-function tailOf(r,s){if(!r||r.w!==s)return'';if(r.m==='wbf')return S.lang==='ja'?'不戦勝':'WBF';if(r.m==='hantei')return'HT';if(r.m==='ext')return S.lang==='ja'?'延':'Ext';return'';}
+function tailOf(r,s){if(!r||r.w!==s)return'';if(r.m==='wbf')return S.lang==='ja'?'不戦勝':'Win by forfeit';if(r.m==='hantei')return'HT';if(r.m==='ext')return S.lang==='ja'?'延':'Ext';return'';}
 function push(b){const{hist,...rest}=b;b.hist.push(JSON.stringify(rest));if(b.hist.length>80)b.hist.shift();}
 function undoB(b){if(!b.hist.length)return;const o=JSON.parse(b.hist.pop());Object.assign(b,o);}
 function getB(k){const r=R();if(k[0]==='i')return[r.inds[+k.slice(1)],2];if(k==='rep')return[r.team.rep,1];return[r.team.bouts[+k],2];}
@@ -269,9 +269,9 @@ function colH(b,k,s,open,r){
   return `<div class="col ${rd?'rd':'wh'}"><div class="chd"><span class="lb">${rd?t('red'):t('white')}</span><span class="res">${mark}</span></div><div class="cb">${nm}
 <div class="slots">${slots}<span class="fl${d.fc[s]%2===1?' on':''}">▲</span>${tail?`<span class="xt">${tail}</span>`:''}</div>${btns}</div></div>`;
 }
-function resWord(r){if(!r)return'';if(r.w===-1)return t('rDraw');return(r.w===0?t('red'):t('white'))+'（'+{nihon:t('rNihon'),ippon:t('rIppon'),ext:t('rExt'),hantei:t('rHan'),wbf:t('rWbf')}[r.m]+'）';}
+function resWord(r){if(!r)return'';if(r.w===-1)return t('rDraw');const ja=S.lang==='ja';return(r.w===0?t('red'):t('white'))+(ja?'（':' (')+{nihon:t('rNihon'),ippon:t('rIppon'),ext:t('rExt'),hantei:t('rHan'),wbf:t('rWbf')}[r.m]+(ja?'）':')');}
 function resText(r){if(!r)return'';if(r.w===-1)return t('rDraw');
-  return `${t('winner')}：<b>${r.w===0?t('red'):t('white')}</b>（${{nihon:t('rNihon'),ippon:t('rIppon'),ext:t('rExt'),hantei:t('rHan'),wbf:t('rWbf')}[r.m]}）`;}
+  const ja=S.lang==='ja';return `${t('winner')}${ja?'：':': '}<b>${r.w===0?t('red'):t('white')}</b>${ja?'（':' ('}${{nihon:t('rNihon'),ippon:t('rIppon'),ext:t('rExt'),hantei:t('rHan'),wbf:t('rWbf')}[r.m]}${ja?'）':')'}`;}
 function boutH(k,title,open,allowDraw){
   const[b,lim]=getB(k),r=res(b,lim);
   const tag=r?`<span class="tag ok">${t('done')}</span>`:(open?`<span class="tag now">${t('now')}</span>`:'');
@@ -419,7 +419,7 @@ function drawSheet(r){
   const cw=(W-2*P-20)/2;
   items.forEach(o=>{const res0=res(o.b,o.lim),d=der(o.b.ev);
     x.fillStyle=C.ink;x.font=`700 26px ${FONT}`;x.fillText(o.title,P,y+16);
-    if(res0){x.textAlign='right';x.font=`400 22px ${FONT}`;x.fillStyle=C.muted;x.fillText(res0.w===-1?t('rDraw'):t('winner')+'：'+resWord(res0),W-P,y+16);x.textAlign='left';}
+    if(res0){x.textAlign='right';x.font=`400 22px ${FONT}`;x.fillStyle=C.muted;x.fillText(res0.w===-1?t('rDraw'):t('winner')+(S.lang==='ja'?'：':': ')+resWord(res0),W-P,y+16);x.textAlign='left';}
     [0,1].forEach((s,ci)=>{const bx=P+ci*(cw+20),by=y+36,rd=s===0,col=rd?C.red:C.wh;
       x.lineWidth=3;x.strokeStyle=col;x.strokeRect(bx,by,cw,120);
       x.fillStyle=rd?C.red:'#fff';x.fillRect(bx+1.5,by+1.5,cw-3,32);if(!rd){x.fillStyle=C.wh;x.fillRect(bx,by+33,cw,1.5);}
@@ -490,7 +490,7 @@ ja:[['はじめに','<p>Ippon Scoreは、道場の練習試合などのスコア
 ['バックアップと注意','<p>記録はこのスマホの中だけにあります。ブラウザの履歴やWebサイトのデータを消したり、アプリのアイコンを削除したりすると、記録も消えます。iPhoneでは、Safariで開いた画面とホーム画面のアイコンから開いたアプリとで、記録は別々です。</p><p>大事な記録は共有で保存しておいてください。機種変更の前は、最初の画面の「バックアップ」で、すべての記録を1つのファイルに書き出し、新しいスマホで読み込めます。</p><p>このアプリは無料で、現状のまま提供しています。個別のサポートは行っていません。</p>']],
 en:[['Getting started','<p>Ippon Score is a free app for keeping score in kendo practice matches. Records are stored only on this phone and are never sent anywhere.</p><p><b>Add it to your Home Screen.</b> iPhone: open in Safari, tap Share (□ with ↑), scroll down the menu, and tap "+ Add to Home Screen". Android: Chrome menu (⋮) → "Add to Home screen". Open it once from the icon; when the bottom of the screen says "✓ Ready to use without a signal", it works without a connection.</p>'],
 ['Creating a record','<p>On the first screen, tap "+ Individual" or "+ Team". At the top of the record, enter a name (e.g. December practice) and a date. Records are listed on the first screen and can be opened again at any time.</p><p>Records are <b>saved automatically</b>, so there is no Save button. If you go back to the list without entering anything, the record is not kept (if you tapped the wrong button, just go back).</p><p><b>Individual</b>: a record can hold any number of matches. Add one with "+ Next match", enter the names, then keep score.</p><p><b>Team</b>: first use "Enter order" to set the number of players (3–10), team names, and player names from Sempo. For a rematch between the same teams, "+ Rematch with same order" creates a new record with the same names.</p><p>If red and white were entered the wrong way round, or switch for the next match, tap "⇄ Swap red and white". Names and scores swap together; tap again to undo. Names you have entered before appear as suggestions.</p>'],
-['Keeping score','<p>Red is on the left, white on the right. When a point is scored, tap the button on the scorer’s side.</p><ul><li><b>M, K, D, T</b>: men, kote, do, tsuki. Points fill the boxes from the left in the order they are scored.</li><li><b>Hansoku</b>: the first gives ▲. The second gives the opponent an ippon (H).</li><li><b>Forfeit</b>: tap on the winner’s side when the opponent withdraws. Points already scored stay.</li><li><b>Time up</b>: if ippon counts differ, the winner is set (1 ippon). If equal, choose Draw, Extension or Hantei. Extension ends with the next ippon.</li><li><b>↶ Undo</b>: undo one step at a time.</li></ul><p>Two ippon win the match. Finished matches can be reopened with "Edit".</p>'],
+['Keeping score','<p>Red is on the left, white on the right. When a point is scored, tap the button on the scorer’s side.</p><ul><li><b>M, K, D, T</b>: men, kote, do, tsuki. Points fill the boxes from the left in the order they are scored.</li><li><b>Hansoku</b>: the first gives ▲. The second gives the opponent an ippon (H).</li><li><b>Win by forfeit</b>: tap on the winner’s side when the opponent does not appear or withdraws. Points already scored stay.</li><li><b>Time up</b>: if ippon counts differ, the winner is set (1 ippon). If equal, choose Draw, Extension or Hantei. Extension ends with the next ippon.</li><li><b>↶ Undo</b>: undo one step at a time.</li></ul><p>Two ippon win the match. Finished matches can be reopened with "Edit".</p>'],
 ['Team results','<p>The team with more wins wins. If equal, the team with more ippon wins (a forfeit counts as two). If still equal, a Daihyo bout (one ippon) appears; choose a representative from each team. The team result stays at the top while you scroll.</p>'],
 ['Sharing','<p>In a record, tap "⇪ Share" and choose PDF or Image. The phone’s share menu opens, so you can save to Files or send by message. This works without a signal.</p>'],
 ['Backup and notes','<p>Records live only on this phone. Clearing browser history or website data, or deleting the app icon, erases them. On iPhone, records opened in Safari and in the Home Screen app are kept separately.</p><p>Share important records to keep them. Before changing phones, use "Backup" on the first screen to save all records to one file, then load it on the new phone.</p><p>This app is free and provided as is, without individual support.</p>']]
