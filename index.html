@@ -152,7 +152,7 @@ newInd:'＋ 個人戦',newTeam:'＋ 団体戦',recs:'記録',noRecs:'記録は�
 recName:'名前',recPh:'例：12月の練習試合',recDate:'日付',defName:'練習試合',delRec:'削除',delRecQ:'この記録を削除しますか？元に戻せません。',
 nMatch:(n,d)=>`${n}試合（終了 ${d}）`,shareQ:'どの形で共有しますか？',pdf:'PDF',img:'画像',making:'作成中…',
 fbT:'共有ファイルの確認',fbImg:'この画面では、共有のメニューを開けません。画像を長押しすると保存できます。',fbPdf:'この画面では、PDFの共有とダウンロードができません。公開版（ホーム画面に追加したもの）では、iPhoneの共有メニューが開きます。下は同じ内容の画像です。',
-madeBy:'Ippon Score（剣道スコア） ・ © 2026 Ippon Labs',helpBtn:'？ 使い方',autoSave:'✓ 自動で保存されます',helpClose:'← 戻る',bkT:'バックアップ',bkHint:'記録はこのスマホの中だけにあります。機種変更の前や、念のための保存に、すべての記録を1つのファイルに書き出せます。',bkOut:'すべての記録を書き出す',bkIn:'ファイルから読み込む',bkNone:'書き出す記録がありません。',bkDone:(a,b)=>`${a}件の記録を読み込みました。`+(b?`（${b}件はすでにあったので、そのままにしました）`:''),bkErr:'読み込めませんでした。Ippon Scoreで書き出したファイルを選んでください。',bkFb:'この画面ではファイルを保存できません。公開版（ホーム画面に追加したもの）で使ってください。',fbLink:'ご意見・不具合の連絡',offOk:'✓ この端末では、電波がなくても使えます',offIos:'このブラウザでは、電波がないと開けません。Safariから追加してください。',offWait:'オフラインの準備中です。ネットにつないだまま、しばらく開いておいてください。',instT:'ホーム画面に追加して使ってください',instB:'追加すると、電波がなくても使え、記録も消えにくくなります。<br>iPhone：<b>Safari</b>で開き、共有ボタン（□に↑）→「ホーム画面に追加」<br>Android：Chromeのメニュー（︙）→「ホーム画面に追加」',instIosOther:'iPhoneでは、<b>Safari</b>から追加したアイコンだけが電波のない場所でも開けます。ChromeなどSafari以外のブラウザから追加したアイコンは、電波がないと開けません。このページをSafariで開き直してから追加してください。',saveErr:'記録を保存できませんでした。容量がいっぱいの可能性があります。古い記録を共有で保存してから、削除してください。',
+madeBy:'Ippon Score（剣道スコア） ・ © 2026 Ippon Labs',helpBtn:'？ 使い方',swap:'⇄ 赤と白を入れ替える',copyT:'＋ 同じオーダーでもう1試合',swapped:'赤と白を入れ替えました',ver:v=>`版 ${v}`,autoSave:'✓ 自動で保存されます',helpClose:'← 戻る',bkT:'バックアップ',bkHint:'記録はこのスマホの中だけにあります。機種変更の前や、念のための保存に、すべての記録を1つのファイルに書き出せます。',bkOut:'すべての記録を書き出す',bkIn:'ファイルから読み込む',bkNone:'書き出す記録がありません。',bkDone:(a,b)=>`${a}件の記録を読み込みました。`+(b?`（${b}件はすでにあったので、そのままにしました）`:''),bkErr:'読み込めませんでした。Ippon Scoreで書き出したファイルを選んでください。',bkFb:'この画面ではファイルを保存できません。公開版（ホーム画面に追加したもの）で使ってください。',fbLink:'ご意見・不具合の連絡',offOk:'✓ この端末では、電波がなくても使えます',offIos:'このブラウザでは、電波がないと開けません。Safariから追加してください。',offWait:'オフラインの準備中です。ネットにつないだまま、しばらく開いておいてください。',instT:'ホーム画面に追加して使ってください',instB:'追加すると、電波がなくても使え、記録も消えにくくなります。<br>iPhone：<b>Safari</b>で開き、共有ボタン（□に↑）→「ホーム画面に追加」<br>Android：Chromeのメニュー（︙）→「ホーム画面に追加」',instIosOther:'iPhoneでは、<b>Safari</b>から追加したアイコンだけが電波のない場所でも開けます。ChromeなどSafari以外のブラウザから追加したアイコンは、電波がないと開けません。このページをSafariで開き直してから追加してください。',saveErr:'記録を保存できませんでした。容量がいっぱいの可能性があります。古い記録を共有で保存してから、削除してください。',
 foot:'無料・現状のまま提供・個別のサポートはありません。データはこの端末の中だけに保存されます。ブラウザの履歴を消すと消える場合があるので、大事な結果は共有ボタンで保存してください。<br>Ippon Score ・ © 2026 Ippon Labs<br>大会の運営に使えるアプリも準備中です。'},
 en:{h1:'Ippon Score',sub:'Kendo Scorekeeper · Ippon Labs',ind:'Individual',team:'Team',red:'Red',white:'White',
 phR:'Red player',phW:'White player',teamR:'Red team',teamW:'White team',noName:'(no name)',mk:{M:'M',K:'K',D:'D',T:'T',H:'H'},foul:'Hansoku',wbf:'Forfeit',
@@ -169,7 +169,7 @@ newInd:'+ Individual',newTeam:'+ Team',recs:'Records',noRecs:'No records yet. Cr
 recName:'Name',recPh:'e.g. December practice matches',recDate:'Date',defName:'Practice',delRec:'Delete',delRecQ:'Delete this record? This cannot be undone.',
 nMatch:(n,d)=>`${n} matches (${d} done)`,shareQ:'Share as',pdf:'PDF',img:'Image',making:'Making…',
 fbT:'Shared file preview',fbImg:'The share menu cannot open on this screen. Press and hold the image to save it.',fbPdf:'PDF sharing and downloads do not work on this screen. In the published app (added to the Home Screen), the iPhone share menu opens. Below is the same content as an image.',
-madeBy:'Ippon Score – Kendo Scorekeeper · © 2026 Ippon Labs',helpBtn:'? Help',autoSave:'✓ Saved automatically',helpClose:'← Back',bkT:'Backup',bkHint:'Records live only on this phone. Before changing phones, or just to be safe, you can save all records to one file.',bkOut:'Save all records to a file',bkIn:'Load from a file',bkNone:'There are no records to save.',bkDone:(a,b)=>`Loaded ${a} record(s).`+(b?` (${b} already existed and were kept as they are.)`:''),bkErr:'Could not load. Choose a file saved from Ippon Score.',bkFb:'Files cannot be saved on this screen. Use the published app (added to the Home Screen).',fbLink:'Feedback / report a problem',offOk:'✓ Ready to use without a signal on this device',offIos:'This browser cannot open the app without a signal. Add it from Safari.',offWait:'Getting ready for offline use. Keep this open with a connection for a moment.',instT:'Add this app to your Home Screen',instB:'It then works without a signal, and your records are less likely to be erased.<br>iPhone: open in <b>Safari</b>, then Share button (□ with ↑) → "Add to Home Screen"<br>Android: Chrome menu (⋮) → "Add to Home screen"',instIosOther:'On iPhone, only icons added from <b>Safari</b> open without a signal. Icons added from Chrome or other browsers need a connection. Please open this page in Safari, then add it.',saveErr:'Could not save. Storage may be full. Share old records to keep them, then delete them.',
+madeBy:'Ippon Score – Kendo Scorekeeper · © 2026 Ippon Labs',helpBtn:'? Help',swap:'⇄ Swap red and white',copyT:'+ Rematch with same order',swapped:'Swapped red and white',ver:v=>`Version ${v}`,autoSave:'✓ Saved automatically',helpClose:'← Back',bkT:'Backup',bkHint:'Records live only on this phone. Before changing phones, or just to be safe, you can save all records to one file.',bkOut:'Save all records to a file',bkIn:'Load from a file',bkNone:'There are no records to save.',bkDone:(a,b)=>`Loaded ${a} record(s).`+(b?` (${b} already existed and were kept as they are.)`:''),bkErr:'Could not load. Choose a file saved from Ippon Score.',bkFb:'Files cannot be saved on this screen. Use the published app (added to the Home Screen).',fbLink:'Feedback / report a problem',offOk:'✓ Ready to use without a signal on this device',offIos:'This browser cannot open the app without a signal. Add it from Safari.',offWait:'Getting ready for offline use. Keep this open with a connection for a moment.',instT:'Add this app to your Home Screen',instB:'It then works without a signal, and your records are less likely to be erased.<br>iPhone: open in <b>Safari</b>, then Share button (□ with ↑) → "Add to Home Screen"<br>Android: Chrome menu (⋮) → "Add to Home screen"',instIosOther:'On iPhone, only icons added from <b>Safari</b> open without a signal. Icons added from Chrome or other browsers need a connection. Please open this page in Safari, then add it.',saveErr:'Could not save. Storage may be full. Share old records to keep them, then delete them.',
 foot:'Free, provided as is, no individual support. Data stays on this device only and may be lost if you clear browser history, so save important results with the Share button.<br>Ippon Score · © 2026 Ippon Labs<br>A tournament management app is coming soon.'}
 };
 const KEY='kendoScoreLite3';
@@ -180,6 +180,7 @@ const newTeam=n=>({n,names:['',''],mem:[[],[]],bouts:Array.from({length:n},nb),r
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');};
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 let S=null,clr=null,shareAsk=false,busy=false,bkMsg='';
+const APP_VERSION='1.0';
 const FEEDBACK_URL='https://forms.gle/UZHUembhzqxV7STN8'; // Googleフォームなどのアドレスを入れると、画面の下に「ご意見」のリンクが出る
 try{S=JSON.parse(localStorage.getItem(KEY));}catch(e){}
 if(!S||!S.recs){
@@ -245,7 +246,7 @@ function colH(b,k,s,open,r){
   const lock=!!r||b.end==='tie'||b.end==='hpick';
   const ph=esc(rd?t('phR'):t('phW')),mem=k==='rep'?(R().team.mem[s]||[]).filter(Boolean):[];
   const nm=k==='rep'&&mem.length?`<select data-nm="rep:${s}" aria-label="${ph}" style="width:100%"><option value="">${t('pick')}</option>${mem.map(m=>`<option${m===name?' selected':''}>${esc(m)}</option>`).join('')}</select>`
-    :(k==='rep'||(k[0]==='i'&&open))?`<input type="text" data-nm="${k}:${s}" value="${esc(name)}" placeholder="${ph}" aria-label="${ph}">`
+    :(k==='rep'||(k[0]==='i'&&open))?`<input type="text" data-nm="${k}:${s}" value="${esc(name)}" placeholder="${ph}" aria-label="${ph}" list="dlP" autocomplete="off">`
     :`<div class="pn${name?'':' none'}">${name?esc(name):t('noName')}</div>`;
   const btns=open?`<div class="bb">${['M','K','D','T'].map(x=>`<button class="mb" type="button" data-a="ev" data-k="${k}" data-s="${s}" data-t="${x}"${lock?' disabled':''}>${esc(t('mk')[x])}</button>`).join('')}<button class="mb w2" type="button" data-a="ev" data-k="${k}" data-s="${s}" data-t="F"${lock?' disabled':''}>${t('foul')}</button><button class="mb w2" type="button" data-a="wbf" data-k="${k}" data-s="${s}"${lock?' disabled':''}>${t('wbf')}</button></div>`:'';
   return `<div class="col ${rd?'rd':'wh'}"><div class="chd"><span class="lb">${rd?t('red'):t('white')}</span><span class="res">${mark}</span></div><div class="cb">${nm}
@@ -266,7 +267,7 @@ function boutH(k,title,open,allowDraw){
     h+=`<div class="ctl">${!r&&!b.end?`<button class="btn pri" type="button" data-a="end" data-k="${k}">${t('end')}</button>`:''}<button class="btn" type="button" data-a="undo" data-k="${k}"${b.hist.length?'':' disabled'}>${t('undo')}</button></div>`;
     if(b.ext&&!r)h+=`<div class="st"><b>${t('extNow')}</b></div>`;
     if(k[0]==='i')h+=clr==='del:'+k?`<div class="ask">${t('delQ')}<div class="ctl"><button class="btn warn" type="button" data-a="clrYes">${t('del')}</button><button class="btn" type="button" data-a="clrNo">${t('cNo')}</button></div></div>`
-      :`<div class="ctl"><button class="btn sm" type="button" data-a="delAsk" data-k="${k}" style="flex:0 1 auto">${t('del')}</button></div>`;
+      :`<div class="ctl"><button class="btn sm" type="button" data-a="swapB" data-k="${k}" style="flex:0 1 auto">${t('swap')}</button><button class="btn sm" type="button" data-a="delAsk" data-k="${k}" style="flex:0 1 auto">${t('del')}</button></div>`;
   }
   if(r)h+=`<div class="st">${resText(r)}</div>`;
   return h+'</div>';
@@ -310,11 +311,11 @@ ${shareAsk?`<div class="ask" style="margin:-4px 0 12px"><b>${t('shareQ')}</b><di
 function renderOrder(T){
   const pn=posNames(T.n);
   const side=s=>`<h3><span class="dot${s?'':' r'}"></span>${s?t('teamW'):t('teamR')}</h3>
-<div class="odr team"><label for="tn${s}">${t('teamName')}</label><input type="text" id="tn${s}" data-tn="${s}" value="${esc(T.names[s])}"></div>
-${pn.map((p,i)=>`<div class="odr"><label for="m${s}_${i}">${esc(p)}</label><input type="text" id="m${s}_${i}" data-mem="${s}:${i}" value="${esc((T.mem[s]||[])[i]||'')}"></div>`).join('')}`;
+<div class="odr team"><label for="tn${s}">${t('teamName')}</label><input type="text" id="tn${s}" data-tn="${s}" value="${esc(T.names[s])}" list="dlT" autocomplete="off"></div>
+${pn.map((p,i)=>`<div class="odr"><label for="m${s}_${i}">${esc(p)}</label><input type="text" id="m${s}_${i}" data-mem="${s}:${i}" value="${esc((T.mem[s]||[])[i]||'')}" list="dlP" autocomplete="off"></div>`).join('')}`;
   return `<section class="panel od"><h2>${t('orderT')}</h2>
 <div class="row"><label for="nSel">${t('n')}</label><select id="nSel">${Array.from({length:8},(_,i)=>i+3).map(n=>`<option value="${n}"${n===T.n?' selected':''}>${n}</option>`).join('')}</select></div>
-<p class="hint">${t('orderHint')}</p>${side(0)}${side(1)}
+<p class="hint">${t('orderHint')}</p><div class="ctl"><button class="btn" type="button" data-a="swapT" style="flex:0 1 auto">${t('swap')}</button></div>${side(0)}${side(1)}
 <button class="btn pri bigbtn" type="button" data-a="odDone">${t('doneBtn')}</button></section>`;
 }
 function teamH(T){
@@ -325,7 +326,8 @@ function teamH(T){
   let h=`<section class="sum"><div class="sumh"><b>${t('sumT')}</b></div>
 <table class="stb"><tr><th></th><th>${t('wins')}</th><th>${t('ip')}</th></tr>${tr(0)}${tr(1)}</table>
 <div class="verdict${c.st==='rep'?' go':''}">${esc(verdictOf(T,c))}</div></section>`;
-  h+=`<button class="btn bigbtn${empty?' pri':''}" type="button" data-a="odOpen" style="margin:-4px 0 ${empty?'4':'14'}px">✎ ${t('order')}</button>`;
+  h+=`<button class="btn bigbtn${empty?' pri':''}" type="button" data-a="odOpen" style="margin:-4px 0 ${empty?'4':'8'}px">✎ ${t('order')}</button>`;
+  if(!empty)h+=`<div class="ctl" style="margin:0 0 14px"><button class="btn" type="button" data-a="swapT">${t('swap')}</button><button class="btn" type="button" data-a="copyT">${t('copyT')}</button></div>`;
   if(empty)h+=`<p class="hint" style="margin:0 0 14px">${t('noOrder')}</p>`;
   T.bouts.forEach((b,i)=>{h+=boutH(String(i),pn[i],T.open===i,true);});
   const needRep=c.st==='rep'||(c.st==='done'&&c.by===t('byR'));
@@ -338,12 +340,13 @@ function indH(r){
 }
 function render(){
   document.documentElement.lang=S.lang;
-  $('#h1').textContent=t('h1');$('#sub').textContent=t('sub');$('#foot').innerHTML=t('foot')+(FEEDBACK_URL?`<br><a href="${esc(FEEDBACK_URL)}" target="_blank" rel="noopener">${t('fbLink')}</a>`:'');
+  $('#h1').textContent=t('h1');$('#sub').textContent=t('sub');$('#foot').innerHTML=t('foot')+'<br>'+t('ver')(APP_VERSION)+(FEEDBACK_URL?`<br><a href="${esc(FEEDBACK_URL)}" target="_blank" rel="noopener">${t('fbLink')}</a>`:'');
   $('#help').textContent=S.view==='help'?t('helpClose'):t('helpBtn');
   if(S.view==='help'){renderHelp();save();return;}
   const r=R();
   if(!r)renderHome();
   else $('#main').innerHTML=(r.team&&r.team.editor?'':topH(r))+(r.kind==='team'?teamH(r.team):indH(r));
+  if(r)$('#main').insertAdjacentHTML('beforeend',datalists());
   save();
 }
 function doClear(what){
@@ -452,13 +455,13 @@ async function exportAll(){
 }
 const HELP={
 ja:[['はじめに','<p>Ippon Scoreは、道場の練習試合などのスコアを付けるための無料のアプリです。記録はこのスマホの中だけに保存され、どこにも送られません。</p><p><b>ホーム画面に追加して使ってください。</b>iPhoneはSafariで開き、共有ボタン（□に↑）→「ホーム画面に追加」。Androidは、Chromeのメニュー（︙）→「ホーム画面に追加」。追加したアイコンから一度開き、画面の一番下に「✓ この端末では、電波がなくても使えます」と出れば、電波のない場所でも使えます。</p>'],
-['記録を作る','<p>最初の画面の「＋ 個人戦」「＋ 団体戦」で新しい記録を作ります。記録の画面の上で、名前（例：12月の練習試合）と日付を入れます。作った記録は最初の画面に一覧で並び、いつでも開き直せます。</p><p>記録は<b>自動で保存</b>されるので、保存ボタンはありません。何も入力せずに「← 一覧」で戻ると、その記録は残りません（押し間違えたときは、戻るだけで大丈夫です）。</p><p><b>個人戦</b>は、1つの記録の中に何試合でも入れられます。「＋ 次の試合」で試合を足し、選手名を入れてからスコアを付けます。</p><p><b>団体戦</b>は、まず「オーダー入力」で人数（3〜10人）、チーム名、先鋒からの選手名を入れます。</p>'],
+['記録を作る','<p>最初の画面の「＋ 個人戦」「＋ 団体戦」で新しい記録を作ります。記録の画面の上で、名前（例：12月の練習試合）と日付を入れます。作った記録は最初の画面に一覧で並び、いつでも開き直せます。</p><p>記録は<b>自動で保存</b>されるので、保存ボタンはありません。何も入力せずに「← 一覧」で戻ると、その記録は残りません（押し間違えたときは、戻るだけで大丈夫です）。</p><p><b>個人戦</b>は、1つの記録の中に何試合でも入れられます。「＋ 次の試合」で試合を足し、選手名を入れてからスコアを付けます。</p><p><b>団体戦</b>は、まず「オーダー入力」で人数（3〜10人）、チーム名、先鋒からの選手名を入れます。同じチーム同士でもう一度対戦するときは「＋ 同じオーダーでもう1試合」で、チーム名と選手名を引き継いだ新しい記録を作れます。</p><p>赤と白を逆に入れてしまったときや、次の試合で赤白が替わるときは「⇄ 赤と白を入れ替える」を押します。名前もスコアも一緒に入れ替わり、もう一度押せば元に戻ります。一度入れた名前は、入力のときに候補として出ます。</p>'],
 ['スコアの付け方','<p>赤が左、白が右です。一本が入ったら、取った選手の側のボタンを押します。</p><ul><li><b>メ・コ・ド・ツ</b>：面・小手・胴・突き。取った順に、左の枠から入ります。</li><li><b>反則</b>：1回目は▲が付きます。2回目で相手に一本（反）が入ります。</li><li><b>不戦勝</b>：相手が棄権したとき、勝った側で押します。それまでの一本は残ります。</li><li><b>時間終了</b>：一本の数に差があれば勝敗が決まります（一本勝ち）。同じなら、引き分け・延長・Hantei（判定）を選びます。延長は、次の一本で決着です。</li><li><b>↶ 1つ戻す</b>：押し間違えたときに、1つずつ戻せます。</li></ul><p>二本取った時点で、二本勝ちになります。終わった試合は「修正する」で開き直せます。</p>'],
 ['団体戦の勝敗','<p>勝数（勝った試合の数）が多いチームの勝ちです。同じなら本数（取った一本の数。不戦勝は二本）で決めます。それも同じなら代表戦（一本勝負）が出るので、両チームから代表者を選んで行います。チームの結果は、画面を下にずらしても上に残ります。</p>'],
 ['共有','<p>記録の画面の「⇪ 共有」から、PDFか画像を選びます。iPhoneの共有メニューが開くので、「ファイルに保存」したり、LINEやメッセージで送ったりできます。電波がない場所でも作れます。</p>'],
 ['バックアップと注意','<p>記録はこのスマホの中だけにあります。ブラウザの履歴やWebサイトのデータを消したり、アプリのアイコンを削除したりすると、記録も消えます。iPhoneでは、Safariで開いた画面とホーム画面のアイコンから開いたアプリとで、記録は別々です。</p><p>大事な記録は共有で保存しておいてください。機種変更の前は、最初の画面の「バックアップ」で、すべての記録を1つのファイルに書き出し、新しいスマホで読み込めます。</p><p>このアプリは無料で、現状のまま提供しています。個別のサポートは行っていません。</p>']],
 en:[['Getting started','<p>Ippon Score is a free app for keeping score in kendo practice matches. Records are stored only on this phone and are never sent anywhere.</p><p><b>Add it to your Home Screen.</b> iPhone: open in Safari, tap Share (□ with ↑) → "Add to Home Screen". Android: Chrome menu (⋮) → "Add to Home screen". Open it once from the icon; when the bottom of the screen says "✓ Ready to use without a signal", it works without a connection.</p>'],
-['Creating a record','<p>On the first screen, tap "+ Individual" or "+ Team". At the top of the record, enter a name (e.g. December practice) and a date. Records are listed on the first screen and can be opened again at any time.</p><p>Records are <b>saved automatically</b>, so there is no Save button. If you go back to the list without entering anything, the record is not kept (if you tapped the wrong button, just go back).</p><p><b>Individual</b>: a record can hold any number of matches. Add one with "+ Next match", enter the names, then keep score.</p><p><b>Team</b>: first use "Enter order" to set the number of players (3–10), team names, and player names from Sempo.</p>'],
+['Creating a record','<p>On the first screen, tap "+ Individual" or "+ Team". At the top of the record, enter a name (e.g. December practice) and a date. Records are listed on the first screen and can be opened again at any time.</p><p>Records are <b>saved automatically</b>, so there is no Save button. If you go back to the list without entering anything, the record is not kept (if you tapped the wrong button, just go back).</p><p><b>Individual</b>: a record can hold any number of matches. Add one with "+ Next match", enter the names, then keep score.</p><p><b>Team</b>: first use "Enter order" to set the number of players (3–10), team names, and player names from Sempo. For a rematch between the same teams, "+ Rematch with same order" creates a new record with the same names.</p><p>If red and white were entered the wrong way round, or switch for the next match, tap "⇄ Swap red and white". Names and scores swap together; tap again to undo. Names you have entered before appear as suggestions.</p>'],
 ['Keeping score','<p>Red is on the left, white on the right. When a point is scored, tap the button on the scorer’s side.</p><ul><li><b>M, K, D, T</b>: men, kote, do, tsuki. Points fill the boxes from the left in the order they are scored.</li><li><b>Hansoku</b>: the first gives ▲. The second gives the opponent an ippon (H).</li><li><b>Forfeit</b>: tap on the winner’s side when the opponent withdraws. Points already scored stay.</li><li><b>Time up</b>: if ippon counts differ, the winner is set (1 ippon). If equal, choose Draw, Extension or Hantei. Extension ends with the next ippon.</li><li><b>↶ Undo</b>: undo one step at a time.</li></ul><p>Two ippon win the match. Finished matches can be reopened with "Edit".</p>'],
 ['Team results','<p>The team with more wins wins. If equal, the team with more ippon wins (a forfeit counts as two). If still equal, a Daihyo bout (one ippon) appears; choose a representative from each team. The team result stays at the top while you scroll.</p>'],
 ['Sharing','<p>In a record, tap "⇪ Share" and choose PDF or Image. The phone’s share menu opens, so you can save to Files or send by message. This works without a signal.</p>'],
@@ -467,6 +470,21 @@ en:[['Getting started','<p>Ippon Score is a free app for keeping score in kendo 
 function renderHelp(){
   $('#main').innerHTML=`<div class="help">`+HELP[S.lang].map(([h,b])=>`<section class="panel"><h2>${h}</h2>${b}</section>`).join('')+`<button class="btn pri bigbtn" type="button" data-a="helpBack" style="margin-top:0">${t('helpClose')}</button></div>`;
 }
+
+/* 名前の候補：保存してある記録の中の名前だけから作る */
+function datalists(){
+  const P=new Set(),T=new Set();
+  S.recs.forEach(r=>{
+    if(r.kind==='ind')r.inds.forEach(b=>b.names.forEach(n=>n&&P.add(n.trim())));
+    else{(r.team.names||[]).forEach(n=>n&&T.add(n.trim()));(r.team.mem||[]).forEach(m=>(m||[]).forEach(n=>n&&P.add(n.trim())));(r.team.rep.names||[]).forEach(n=>n&&P.add(n.trim()));}
+  });
+  const opt=set=>[...set].filter(Boolean).sort((a,b)=>a.localeCompare(b,'ja')).map(n=>`<option value="${esc(n)}">`).join('');
+  return `<datalist id="dlP">${opt(P)}</datalist><datalist id="dlT">${opt(T)}</datalist>`;
+}
+/* 赤白の入れ替え：名前もスコアも一緒に入れ替える。もう一度押せば元に戻る */
+function swapCore(b){b.ev=(b.ev||[]).map(e=>({s:1-e.s,t:e.t}));if(b.wbf!=null)b.wbf=1-b.wbf;if(b.hw!=null)b.hw=1-b.hw;b.names=[b.names[1]||'',b.names[0]||''];}
+function swapB(b){swapCore(b);b.hist=(b.hist||[]).map(j=>{try{const o=JSON.parse(j);swapCore(o);return JSON.stringify(o);}catch(e){return j;}});}
+function swapTeam(T){T.names=[T.names[1]||'',T.names[0]||''];T.mem=[(T.mem[1]||[]).slice(),(T.mem[0]||[]).slice()];T.bouts.forEach(swapB);swapB(T.rep);}
 function act(a,k,s,tp){
   if(a==='instHide'){S.hideInstall=true;render();return;}
   if(a==='bkIn'){bkMsg='';const f=$('#bkFile');if(f)f.click();return;}
@@ -491,6 +509,10 @@ function act(a,k,s,tp){
   if(a==='addInd'){rec.inds.push(nb());rec.indOpen=rec.inds.length-1;clr=null;render();const f=document.querySelector(`[data-nm="i${rec.indOpen}:0"]`);if(f){f.scrollIntoView({block:'center'});f.focus();}return;}
   if(a==='open'){clr=null;if(k[0]==='i')rec.indOpen=+k.slice(1);else rec.team.open=k==='rep'?'rep':+k;render();return;}
   if(a==='close'){clr=null;if(k[0]==='i')rec.indOpen=-1;else rec.team.open=-1;render();return;}
+  if(a==='swapT'){swapTeam(rec.team);render();return;}
+  if(a==='swapB'){swapB(getB(k)[0]);render();return;}
+  if(a==='copyT'){const T=rec.team,nt=newTeam(T.n);nt.names=T.names.slice();nt.mem=[(T.mem[0]||[]).slice(),(T.mem[1]||[]).slice()];
+    const nr={id:uid(),kind:'team',name:rec.name,date:today(),created:Date.now(),team:nt};S.recs.push(nr);S.cur=nr.id;clr=null;shareAsk=false;render();window.scrollTo(0,0);return;}
   if(a==='odOpen'){rec.team.editor=true;clr=null;shareAsk=false;render();window.scrollTo(0,0);return;}
   if(a==='odDone'){rec.team.editor=false;render();window.scrollTo(0,0);return;}
   const[b,lim]=getB(k);
