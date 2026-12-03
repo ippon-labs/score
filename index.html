@@ -190,12 +190,14 @@ const nb=()=>({ev:[],names:['',''],wbf:null,end:null,hw:null,ext:false,extAt:0,h
 const newTeam=n=>({n,names:['',''],mem:[[],[]],bouts:Array.from({length:n},nb),rep:nb(),open:0,editor:false});
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');};
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+/* 初めて開いたときの言語：スマホの言語の設定が日本語なら日本語、それ以外は英語 */
+function defLang(){try{const l=(navigator.languages&&navigator.languages[0])||navigator.language||'';return /^ja/i.test(l)?'ja':'en';}catch(e){return 'en';}}
 let S=null,clr=null,shareAsk=false,busy=false,bkMsg='';
-const APP_VERSION='1.9';
+const APP_VERSION='2.0';
 const FEEDBACK_URL='https://forms.gle/UZHUembhzqxV7STN8'; // Googleフォームなどのアドレスを入れると、画面の下に「ご意見」のリンクが出る
 try{S=JSON.parse(localStorage.getItem(KEY));}catch(e){}
 if(!S||!S.recs){
-  S={lang:'ja',recs:[],cur:null};
+  S={lang:defLang(),recs:[],cur:null};
   // 試作①の記録を引き継ぐ
   try{const o=JSON.parse(localStorage.getItem('kendoScoreLite2'));if(o){S.lang=o.lang||'ja';
     if(o.inds&&o.inds.some(b=>b.ev.length||b.names.some(Boolean)))S.recs.push({id:uid(),kind:'ind',name:'',date:today(),created:Date.now(),inds:o.inds,indOpen:-1});
