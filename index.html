@@ -162,7 +162,7 @@ clear:'消す…',clearT:'何を消しますか？',cScore:'スコアだけ消�
 cIndAll:'すべての試合を消す',indN:n=>`第${n}試合`,add:'＋ 次の試合',del:'この試合を削除',delQ:'この試合を削除しますか？',pick:'選ぶ',
 newInd:'＋ 個人戦',newTeam:'＋ 団体戦',recs:'記録',noRecs:'記録はまだありません。上のボタンで新しく作ります。',back:'← 一覧',share:'共有',
 recName:'名前',recPh:'例：12月の練習試合',recDate:'日付',defName:'練習試合',delRec:'削除',delRecQ:'この記録を削除しますか？元に戻せません。',
-nMatch:(n,d)=>`${n}試合（終了 ${d}）`,shareQ:'どの形で共有しますか？',pdf:'PDF',img:'画像',making:'作成中…',
+nMatch:(n,d)=>`${n}試合（終了 ${d}）`,shareQ:'どの形で共有しますか？（CSVはExcelなどの表計算用）',pdf:'PDF',img:'画像',making:'作成中…',
 fbT:'共有ファイルの確認',fbImg:'この画面では、共有のメニューを開けません。画像を長押しすると保存できます。',fbPdf:'この画面では、PDFの共有とダウンロードができません。公開版（ホーム画面に追加したもの）では、iPhoneの共有メニューが開きます。下は同じ内容の画像です。',
 madeBy:'Ippon Score（剣道スコア） ・ © 2026 Ippon Labs',helpBtn:'？ 使い方',memo:'メモ',memoPh:'例：延長2回。○○の面がよかった',teamMemo:'この団体戦のメモ',shMemo:'メモも共有に含める',csvT:'表計算用（Excelなど）',csvHint:'道場の記録として残すときに使います。1試合を1行にした表（CSV）を書き出し、Excelなどでそのまま開けます。',csvBtn:'表計算用（CSV）で書き出す',csvFrom:'開始日',csvTo:'終了日',csvAll:'日付を空にすると、すべての記録を書き出します。',csvGo:'書き出す',csvNone:'その期間の記録はありません。',updT:'新しい版があります。',updGo:'更新する',inT:'ホーム画面に追加すると、アプリのように使えます',inS:'電波がなくても使えて、記録も消えにくくなります。',inStepsI:['画面の下（iPadは上）の共有ボタン <b><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></b> を押す','出てきたメニューを<b>下にスクロール</b>する','<b>「<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> ホーム画面に追加」</b>を押す'],inStepsA:['右上のメニュー <b>︙</b> を押す','<b>「ホーム画面に追加」</b>（または「アプリをインストール」）を押す'],
 iaT:'LINEなどのアプリの中で開いています',iaSi:'<b>Safariで開いてホーム画面に追加すると、オフラインでもアプリのように使えるようになります。</b>',iaS:'<b>ブラウザで開いてホーム画面に追加すると、オフラインでもアプリのように使えるようになります。</b>',iaStepsI:['画面の端にある <b>…</b> などのメニューを押す','<b>「ブラウザで開く」</b>、または<b>「リンクをコピー」</b>などを押す','<b>Safari</b>で開き（コピーした場合は、Safariに貼り付けて開く）、案内に沿ってホーム画面に追加する'],iaStepsA:['画面の端にある <b>︙</b> などのメニューを押す','<b>「ブラウザで開く」</b>、または<b>「リンクをコピー」</b>などを押す','<b>Chrome</b>で開き（コピーした場合は、Chromeに貼り付けて開く）、案内に沿ってホーム画面に追加する'],
@@ -171,9 +171,9 @@ foot:'無料・現状のまま提供・個別のサポートはありません�
 en:{h1:'Ippon Score',sub:'Kendo Scorekeeper · Ippon Labs',ind:'Individual',team:'Team',red:'Red',white:'White',
 phR:'Red player',phW:'White player',teamR:'Red team',teamW:'White team',noName:'(no name)',mk:{M:'M',K:'K',D:'D',T:'T',H:'H'},foul:'Hansoku',wbf:'Win by forfeit',
 end:'Time up',undo:'↶ Undo',edit:'Edit',input:'Enter',close:'Close',
-tieQ:'Ippon counts are equal. What next?',draw:'Draw',ext:'Extension',hantei:'Hantei',pickQ:'Choose the Hantei winner',winR:'Red wins',winW:'White wins',
-now:'Now',done:'Done',extNow:'Extension (next ippon wins)',
-rNihon:'2 ippon',rIppon:'1 ippon',rExt:'Extension',rHan:'Hantei',rWbf:'Win by forfeit',rDraw:'Draw',winner:'Winner',
+tieQ:'Ippon counts are equal. What next?',draw:'Draw',ext:'Encho (extension)',hantei:'Hantei',pickQ:'Choose the Hantei winner',winR:'Red wins',winW:'White wins',
+now:'Now',done:'Done',extNow:'Encho (next ippon wins)',
+rNihon:'2 ippon',rIppon:'1 ippon',rExt:'Encho',rHan:'Hantei',rWbf:'Win by forfeit',rDraw:'Draw',winner:'Winner',
 n:'Players',wins:'Wins',ip:'Ippon',rep:'Daihyo',repNeed:'Wins and ippon are equal. Play the Daihyo bout (one ippon).',sumT:'Team result',
 byW:'wins',byI:'ippon',byR:'Daihyo',teamWin:(c,b)=>`${c} team wins (by ${b})`,open:(d,n)=>`${d} of ${n} bouts done`,
 order:'Enter order (team and player names)',orderT:'Order (Sempo first)',teamName:'Team name',doneBtn:'Done',orderHint:'Changing the number changes the positions. Reducing it deletes the dropped bouts.',noOrder:'Before the bouts, use the button above to add team and player names.',
@@ -181,7 +181,7 @@ clear:'Clear…',clearT:'What do you want to clear?',cScore:'Scores only (keep n
 cIndAll:'All matches',indN:n=>`Match ${n}`,add:'+ Next match',del:'Delete this match',delQ:'Delete this match?',pick:'Choose',
 newInd:'+ Individual',newTeam:'+ Team',recs:'Records',noRecs:'No records yet. Create one with the buttons above.',back:'← List',share:'Share',
 recName:'Name',recPh:'e.g. December practice matches',recDate:'Date',defName:'Practice',delRec:'Delete',delRecQ:'Delete this record? This cannot be undone.',
-nMatch:(n,d)=>`${n} matches (${d} done)`,shareQ:'Share as',pdf:'PDF',img:'Image',making:'Making…',
+nMatch:(n,d)=>`${n} matches (${d} done)`,shareQ:'Share as (CSV is for spreadsheets such as Excel)',pdf:'PDF',img:'Image',making:'Making…',
 fbT:'Shared file preview',fbImg:'The share menu cannot open on this screen. Press and hold the image to save it.',fbPdf:'PDF sharing and downloads do not work on this screen. In the published app (added to the Home Screen), the iPhone share menu opens. Below is the same content as an image.',
 madeBy:'Ippon Score – Kendo Scorekeeper · © 2026 Ippon Labs',helpBtn:'? Help',memo:'Note',memoPh:'e.g. Two extensions. Great men strike',teamMemo:'Notes for this team match',shMemo:'Include notes when sharing',csvT:'For spreadsheets (Excel, etc.)',csvHint:'Useful for keeping dojo records. Saves a table (CSV) with one row per match that opens directly in Excel and similar apps.',csvBtn:'Save as spreadsheet (CSV)',csvFrom:'From',csvTo:'To',csvAll:'Leave the dates empty to include all records.',csvGo:'Save',csvNone:'No records in that period.',updT:'A new version is available.',updGo:'Update',inT:'Add to your Home Screen to use it like an app',inS:'It then works without a signal, and your records are less likely to be erased.',inStepsI:['Tap the Share button <b><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></b> at the bottom (top on iPad)','<b>Scroll down</b> the menu','Tap <b>"<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> Add to Home Screen"</b>'],inStepsA:['Tap the menu <b>⋮</b> at the top right','Tap <b>"Add to Home screen"</b> (or "Install app")'],
 iaT:'You opened this inside an app such as LINE',iaSi:'<b>Open it in Safari and add it to the Home Screen to use it like an app, even offline.</b>',iaS:'<b>Open it in your browser and add it to the Home Screen to use it like an app, even offline.</b>',iaStepsI:['Tap the <b>…</b> (or similar) menu at the edge of the screen','Tap <b>"Open in browser"</b>, or <b>"Copy link"</b>','Open it in <b>Safari</b> (paste the link if you copied it) and follow the guide to add it to the Home Screen'],iaStepsA:['Tap the <b>⋮</b> (or similar) menu at the edge of the screen','Tap <b>"Open in browser"</b>, or <b>"Copy link"</b>','Open it in <b>Chrome</b> (paste the link if you copied it) and follow the guide to add it to the Home screen'],
@@ -199,7 +199,7 @@ const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 function defLang(){try{const l=(navigator.languages&&navigator.languages[0])||navigator.language||'';return /^ja/i.test(l)?'ja':'en';}catch(e){return 'en';}}
 const memoOpen=new Set();let csvOpen=false,csvF='',csvT='';
 let S=null,clr=null,shareAsk=false,busy=false,bkMsg='';
-const APP_VERSION='2.1';
+const APP_VERSION='2.2';
 const FEEDBACK_URL='https://forms.gle/UZHUembhzqxV7STN8'; // Googleフォームなどのアドレスを入れると、画面の下に「ご意見」のリンクが出る
 try{S=JSON.parse(localStorage.getItem(KEY));}catch(e){}
 if(!S||!S.recs){
@@ -256,7 +256,7 @@ function res(b,lim){const d=der(b.ev),c=[d.marks[0].length,d.marks[1].length];
   if(b.end==='draw')return{w:-1,m:'draw',c};
   if(b.end==='hantei'&&b.hw!=null)return{w:b.hw,m:'hantei',c};
   return null;}
-function tailOf(r,s){if(!r||r.w!==s)return'';if(r.m==='wbf')return S.lang==='ja'?'不戦勝':'Win by forfeit';if(r.m==='hantei')return'HT';if(r.m==='ext')return S.lang==='ja'?'延':'Ext';return'';}
+function tailOf(r,s){if(!r||r.w!==s)return'';if(r.m==='wbf')return S.lang==='ja'?'不戦勝':'Win by forfeit';if(r.m==='hantei')return'HT';if(r.m==='ext')return S.lang==='ja'?'延':'Encho';return'';}
 function push(b){const{hist,...rest}=b;b.hist.push(JSON.stringify(rest));if(b.hist.length>80)b.hist.shift();}
 function undoB(b){if(!b.hist.length)return;const m=b.memo;const o=JSON.parse(b.hist.pop());Object.assign(b,o);b.memo=m;}
 function getB(k){const r=R();if(k[0]==='i')return[r.inds[+k.slice(1)],2];if(k==='rep')return[r.team.rep,1];return[r.team.bouts[+k],2];}
@@ -350,7 +350,7 @@ ${csvOpen?`<div class="odr"><label for="csvF">${t('csvFrom')}</label><input type
 /* ===== 画面：1つの記録 ===== */
 function topH(r){
   return `<div class="topbar"><button class="btn" type="button" data-a="home">${t('back')}</button><span class="sp hint" style="margin:0;text-align:center">${t('autoSave')}</span><button class="btn pri" type="button" data-a="shareAsk"${busy?' disabled':''}>${busy?t('making'):'⇪ '+t('share')}</button></div>
-${shareAsk?`<div class="ask" style="margin:-4px 0 12px"><b>${t('shareQ')}</b><div class="ctl"><button class="btn pri" type="button" data-a="shareGo" data-k="pdf">${t('pdf')}</button><button class="btn pri" type="button" data-a="shareGo" data-k="img">${t('img')}</button><button class="btn" type="button" data-a="shareNo">${t('cNo')}</button></div>${hasMemo(r)?`<label class="chk"><input type="checkbox" id="shMemo"${S.shareMemo===false?'':' checked'}> ${t('shMemo')}</label>`:''}</div>`:''}
+${shareAsk?`<div class="ask" style="margin:-4px 0 12px"><b>${t('shareQ')}</b><div class="ctl"><button class="btn pri" type="button" data-a="shareGo" data-k="pdf">${t('pdf')}</button><button class="btn pri" type="button" data-a="shareGo" data-k="img">${t('img')}</button><button class="btn pri" type="button" data-a="shareGo" data-k="csv">CSV</button><button class="btn" type="button" data-a="shareNo">${t('cNo')}</button></div>${hasMemo(r)?`<label class="chk"><input type="checkbox" id="shMemo"${S.shareMemo===false?'':' checked'}> ${t('shMemo')}</label>`:''}</div>`:''}
 <section class="panel meta"><div class="odr"><label for="rn">${t('recName')}</label><input type="text" id="rn" data-meta="name" value="${esc(r.name)}" placeholder="${esc(t('recPh'))}"></div><div class="odr" style="margin:0"><label for="rd">${t('recDate')}</label><input type="date" id="rd" data-meta="date" value="${esc(r.date)}" style="justify-self:start"></div></section>`;
 }
 function renderOrder(T){
@@ -501,10 +501,10 @@ function showFallback(kind,url){
 function hasMemo(r){if(!r)return false;if(r.kind==='ind')return r.inds.some(b=>(b.memo||'').trim());const T=r.team;return !!(T.memo||'').trim()||T.bouts.some(b=>(b.memo||'').trim())||!!(T.rep.memo||'').trim();}
 function wrapLines(x,text,w){const out=[];String(text||'').split(/\r?\n/).forEach(par=>{let line='';for(const ch of par){if(x.measureText(line+ch).width>w&&line){out.push(line);line=ch;}else line+=ch;}out.push(line);});return out.filter((l,i,a)=>l||i<a.length-1);}
 function csvCell(v){v=String(v==null?'':v);return /[",\r\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;}
-async function exportCsv(){
+async function exportCsv(only){
   const ja=S.lang==='ja',f=csvF,to=csvT;
-  const recs=S.recs.filter(r=>(!f||(r.date||'')>=f)&&(!to||(r.date||'')<=to)).sort((a,b)=>(a.date||'').localeCompare(b.date||'')||a.created-b.created);
-  if(!recs.length){bkMsg=t('csvNone');render();return;}
+  const recs=(only?[only]:S.recs.filter(r=>(!f||(r.date||'')>=f)&&(!to||(r.date||'')<=to))).sort((a,b)=>(a.date||'').localeCompare(b.date||'')||a.created-b.created);
+  if(!recs.length){if(!only){bkMsg=t('csvNone');render();}return;}
   const head=ja?['日付','記録の名前','種類','試合','赤の選手','赤のチーム','白の選手','白のチーム','赤の一本','白の一本','赤の反則','白の反則','勝者','決まり方','メモ']
               :['Date','Record','Type','Match','Red player','Red team','White player','White team','Red ippon','White ippon','Red hansoku','White hansoku','Winner','Result','Note'];
   const how=r=>!r?'':r.w===-1?t('rDraw'):{nihon:t('rNihon'),ippon:t('rIppon'),ext:t('rExt'),hantei:t('rHan'),wbf:t('rWbf')}[r.m];
@@ -523,11 +523,11 @@ async function exportCsv(){
       `${t('wins')} ${c.w[0]}-${c.w[1]} / ${t('ip')} ${c.ip[0]}-${c.ip[1]}`,(T.memo||'').trim()]);
   });
   const text='﻿'+rows.map(r=>r.map(csvCell).join(',')).join('\r\n')+'\r\n';
-  const name=today().replace(/-/g,'')+'_ippon-score_'+(f||to?((f||'').replace(/-/g,'')+'-'+(to||'').replace(/-/g,'')):(ja?'all':'all'))+'.csv';
+  const name=only?((only.date||today())+'_'+(only.name||t('defName'))).replace(/[\\/:*?"<>|\s]+/g,'_')+'.csv':today().replace(/-/g,'')+'_ippon-score_'+(f||to?((f||'').replace(/-/g,'')+'-'+(to||'').replace(/-/g,'')):'all')+'.csv';
   const file=new File([text],name,{type:'text/csv'});
   try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:name});return;}}catch(e){if(e&&e.name==='AbortError')return;}
   try{const u=URL.createObjectURL(file),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);}catch(e){}
-  if(/claude/.test(location.hostname)||location.protocol==='file:'){bkMsg=t('bkFb');render();}
+  if(!only&&(/claude/.test(location.hostname)||location.protocol==='file:')){bkMsg=t('bkFb');render();}
 }
 async function exportAll(){
   if(!S.recs.length){bkMsg=t('bkNone');render();return;}
@@ -543,13 +543,13 @@ ja:[['はじめに','<p>Ippon Scoreは、道場の練習試合などのスコア
 ['記録を作る','<p>最初の画面の「＋ 個人戦」「＋ 団体戦」で新しい記録を作ります。記録の画面の上で、名前（例：12月の練習試合）と日付を入れます。作った記録は最初の画面に一覧で並び、いつでも開き直せます。</p><p>記録は<b>自動で保存</b>されるので、保存ボタンはありません。何も入力せずに「← 一覧」で戻ると、その記録は残りません（押し間違えたときは、戻るだけで大丈夫です）。</p><p><b>個人戦</b>は、1つの記録の中に何試合でも入れられます。「＋ 次の試合」で試合を足し、選手名を入れてからスコアを付けます。</p><p><b>団体戦</b>は、まず「オーダー入力」で人数（3〜10人）、チーム名、先鋒からの選手名を入れます。同じチーム同士でもう一度対戦するときは「＋ 同じオーダーでもう1試合」で、チーム名と選手名を引き継いだ新しい記録を作れます。</p><p>赤と白を逆に入れてしまったときや、次の試合で赤白が替わるときは「⇄ 赤と白を入れ替える」を押します。名前もスコアも一緒に入れ替わり、もう一度押せば元に戻ります。一度入れた名前は、入力のときに候補として出ます。</p>'],
 ['スコアの付け方','<p>赤が左、白が右です。一本が入ったら、取った選手の側のボタンを押します。</p><ul><li><b>メ・コ・ド・ツ</b>：面・小手・胴・突き。取った順に、左の枠から入ります。</li><li><b>反則</b>：1回目は▲が付きます。2回目で相手に一本（反）が入ります。</li><li><b>不戦勝</b>：相手が棄権したとき、勝った側で押します。それまでの一本は残ります。</li><li><b>時間終了</b>：一本の数に差があれば勝敗が決まります（一本勝ち）。同じなら、引き分け・延長・Hantei（判定）を選びます。延長は、次の一本で決着です。</li><li><b>↶ 1つ戻す</b>：押し間違えたときに、1つずつ戻せます。</li><li><b>＋ メモ</b>：試合ごとに一言メモを残せます（例：延長2回）。団体戦は、全体のメモも書けます。</li></ul><p>二本取った時点で、二本勝ちになります。終わった試合は「修正する」で開き直せます。</p>'],
 ['団体戦の勝敗','<p>勝数（勝った試合の数）が多いチームの勝ちです。同じなら本数（取った一本の数。不戦勝は二本）で決めます。それも同じなら代表戦（一本勝負）が出るので、両チームから代表者を選んで行います。チームの結果は、画面を下にずらしても上に残ります。</p>'],
-['共有','<p>記録の画面の「⇪ 共有」から、PDFか画像を選びます。iPhoneの共有メニューが開くので、「ファイルに保存」したり、LINEやメッセージで送ったりできます。電波がない場所でも作れます。</p>'],
+['共有','<p>記録の画面の「⇪ 共有」から、PDF・画像・CSV（Excelなどの表計算用）を選びます。iPhoneの共有メニューが開くので、「ファイルに保存」したり、LINEやメッセージで送ったりできます。電波がない場所でも作れます。</p>'],
 ['バックアップと注意','<p>記録はこのスマホの中だけにあります。ブラウザの履歴やWebサイトのデータを消したり、アプリのアイコンを削除したりすると、記録も消えます。iPhoneでは、Safariで開いた画面とホーム画面のアイコンから開いたアプリとで、記録は別々です。</p><p>道場の記録として残したいときは、最初の画面の「表計算用（CSV）で書き出す」で、期間を選んで1試合1行の表に書き出せます。Excelなどでそのまま開けます。</p><p>大事な記録は共有で保存しておいてください。機種変更の前は、最初の画面の「バックアップ」で、すべての記録を1つのファイルに書き出し、新しいスマホで読み込めます。</p><p>このアプリは無料で、現状のまま提供しています。個別のサポートは行っていません。</p>']],
 en:[['Getting started','<p>Ippon Score is a free app for keeping score in kendo practice matches. Records are stored only on this phone and are never sent anywhere.</p><p><b>Add it to your Home Screen.</b> iPhone: open in Safari, tap Share (□ with ↑), scroll down the menu, and tap "+ Add to Home Screen". Android: Chrome menu (⋮) → "Add to Home screen". Open it once from the icon; when the bottom of the screen says "✓ Ready to use without a signal", it works without a connection.</p>'],
 ['Creating a record','<p>On the first screen, tap "+ Individual" or "+ Team". At the top of the record, enter a name (e.g. December practice) and a date. Records are listed on the first screen and can be opened again at any time.</p><p>Records are <b>saved automatically</b>, so there is no Save button. If you go back to the list without entering anything, the record is not kept (if you tapped the wrong button, just go back).</p><p><b>Individual</b>: a record can hold any number of matches. Add one with "+ Next match", enter the names, then keep score.</p><p><b>Team</b>: first use "Enter order" to set the number of players (3–10), team names, and player names from Sempo. For a rematch between the same teams, "+ Rematch with same order" creates a new record with the same names.</p><p>If red and white were entered the wrong way round, or switch for the next match, tap "⇄ Swap red and white". Names and scores swap together; tap again to undo. Names you have entered before appear as suggestions.</p>'],
-['Keeping score','<p>Red is on the left, white on the right. When a point is scored, tap the button on the scorer’s side.</p><ul><li><b>M, K, D, T</b>: men, kote, do, tsuki. Points fill the boxes from the left in the order they are scored.</li><li><b>Hansoku</b>: the first gives ▲. The second gives the opponent an ippon (H).</li><li><b>Win by forfeit</b>: tap on the winner’s side when the opponent does not appear or withdraws. Points already scored stay.</li><li><b>Time up</b>: if ippon counts differ, the winner is set (1 ippon). If equal, choose Draw, Extension or Hantei. Extension ends with the next ippon.</li><li><b>↶ Undo</b>: undo one step at a time.</li><li><b>+ Note</b>: add a short note to each match (e.g. two extensions). Team matches also have a note for the whole match.</li></ul><p>Two ippon win the match. Finished matches can be reopened with "Edit".</p>'],
+['Keeping score','<p>Red is on the left, white on the right. When a point is scored, tap the button on the scorer’s side.</p><ul><li><b>M, K, D, T</b>: men, kote, do, tsuki. Points fill the boxes from the left in the order they are scored.</li><li><b>Hansoku</b>: the first gives ▲. The second gives the opponent an ippon (H).</li><li><b>Win by forfeit</b>: tap on the winner’s side when the opponent does not appear or withdraws. Points already scored stay.</li><li><b>Time up</b>: if ippon counts differ, the winner is set (1 ippon). If equal, choose Draw, Encho (extension) or Hantei. Encho ends with the next ippon.</li><li><b>↶ Undo</b>: undo one step at a time.</li><li><b>+ Note</b>: add a short note to each match (e.g. two extensions). Team matches also have a note for the whole match.</li></ul><p>Two ippon win the match. Finished matches can be reopened with "Edit".</p>'],
 ['Team results','<p>The team with more wins wins. If equal, the team with more ippon wins (a forfeit counts as two). If still equal, a Daihyo bout (one ippon) appears; choose a representative from each team. The team result stays at the top while you scroll.</p>'],
-['Sharing','<p>In a record, tap "⇪ Share" and choose PDF or Image. The phone’s share menu opens, so you can save to Files or send by message. This works without a signal.</p>'],
+['Sharing','<p>In a record, tap "⇪ Share" and choose PDF, Image or CSV (for spreadsheets such as Excel). The phone’s share menu opens, so you can save to Files or send by message. This works without a signal.</p>'],
 ['Backup and notes','<p>Records live only on this phone. Clearing browser history or website data, or deleting the app icon, erases them. On iPhone, records opened in Safari and in the Home Screen app are kept separately.</p><p>To keep dojo records, use "Save as spreadsheet (CSV)" on the first screen to save a table with one row per match for a chosen period. It opens directly in Excel.</p><p>Share important records to keep them. Before changing phones, use "Backup" on the first screen to save all records to one file, then load it on the new phone.</p><p>This app is free and provided as is, without individual support.</p>']]
 };
 function renderHelp(){
@@ -587,7 +587,7 @@ function act(a,k,s,tp){
   if(a==='recDel'){S.recs=S.recs.filter(r=>r.id!==k);clr=null;render();return;}
   if(a==='shareAsk'){shareAsk=!shareAsk;render();return;}
   if(a==='shareNo'){shareAsk=false;render();return;}
-  if(a==='shareGo'){doShare(k);return;}
+  if(a==='shareGo'){if(k==='csv'){shareAsk=false;render();exportCsv(R());return;}doShare(k);return;}
   if(a==='clr'){clr='menu';render();return;}
   if(a==='clrPick'){clr=k;render();return;}
   if(a==='clrNo'){clr=null;render();return;}
