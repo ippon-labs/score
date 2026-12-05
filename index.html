@@ -85,7 +85,9 @@ select{background:var(--bg);border:1px solid var(--line);border-radius:6px;paddi
 .rtitle{display:flex;gap:10px;align-items:center;margin:0 0 12px}.rtitle .tt{flex:1;min-width:0}.rtitle b{display:block;font-size:20px;line-height:1.25;overflow-wrap:anywhere}.rtitle span{color:var(--muted);font-size:14px}
 .ctl.mini .btn{flex:0 1 auto;min-height:36px;font-size:14px}
 .mb{min-height:46px;border-radius:8px;border:2px solid currentColor;background:transparent;font-weight:800;cursor:pointer;font-size:18px;padding:0}
-.mb.fo{min-height:42px;font-size:15px;border-width:1px;font-weight:700}
+.mb.fo{min-height:42px;font-size:15px;border-width:1px;font-weight:700;padding:0 2px}
+html[lang=en] .mb.fo{font-size:13px;letter-spacing:-.01em}html[lang=en] .mb.wb{font-size:12px}
+@media (max-width:350px){html[lang=en] .mb.fo{font-size:11px;letter-spacing:-.02em}html[lang=en] .mb.wb{font-size:11px}}
 .mb.wb{min-height:40px;font-size:13px;border-width:1px;border-style:dashed;font-weight:600;opacity:.85}
 .rd .mb{color:var(--red)}.wh .mb{color:var(--ink)}
 .mb.w2{grid-column:span 1;line-height:1.05;white-space:normal;padding:2px 4px}
@@ -218,7 +220,7 @@ const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 function defLang(){try{const l=(navigator.languages&&navigator.languages[0])||navigator.language||'';return /^ja/i.test(l)?'ja':'en';}catch(e){return 'en';}}
 const memoOpen=new Set();let metaEdit=false;let csvOpen=false,csvF='',csvT='';
 let S=null,clr=null,shareAsk=false,busy=false,bkMsg='';
-const APP_VERSION='2.4';
+const APP_VERSION='2.4.1';
 const FEEDBACK_URL='https://forms.gle/UZHUembhzqxV7STN8'; // Googleフォームなどのアドレスを入れると、画面の下に「ご意見」のリンクが出る
 try{S=JSON.parse(localStorage.getItem(KEY));}catch(e){}
 if(!S||!S.recs){
