@@ -16,12 +16,12 @@
    PICTURE: 赤白の見出しの付いた2つの枠に、取った順で一本が入る
    COLOUR/TYPE: 大会アプリと同じ色の変数（藍 #1f3a5f、紅 #b3261e、紙 #f3f4f1）、文字は端末の標準（英数字）＋各端末の日本語の文字
    LAYOUT: タブ → 団体戦は藍の集計表 → 各試合のカード */
-:root{--bg:#f3f4f1;--panel:#fff;--ink:#18222d;--muted:#66717d;--line:#b3bbc3;--indigo:#1f3a5f;--indigo-ink:#fff;--win:#e6edf6;--sel:#ffe6a0;--warn:#a85f00;--ok:#2f6b3f;--red:#b3261e;
+:root{--bg:#f3f4f1;--panel:#fff;--ink:#18222d;--muted:#56616c;--line:#b3bbc3;--indigo:#1f3a5f;--indigo-ink:#fff;--win:#e6edf6;--sel:#ffe6a0;--warn:#a85f00;--ok:#2f6b3f;--red:#b3261e;
 --font:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Hiragino Sans","Hiragino Kaku Gothic ProN","BIZ UDPGothic","Yu Gothic UI","Yu Gothic",Meiryo,"Noto Sans JP","Noto Sans CJK JP",sans-serif}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#11161c;--panel:#1a222b;--ink:#e6eaee;--muted:#93a0ad;--line:#3d4957;--indigo:#8fb0de;--indigo-ink:#0f1722;--win:#233347;--sel:#5b4a12;--warn:#e0a24a;--ok:#7cc48f;--red:#ef7b72;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#11161c;--panel:#1a222b;--ink:#e6eaee;--muted:#93a0ad;--line:#3d4957;--indigo:#8fb0de;--indigo-ink:#0f1722;--win:#233347;--sel:#5b4a12;--warn:#e0a24a;--ok:#7cc48f;--red:#ef7b72;color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:14px;line-height:1.5;overflow-x:clip;
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.5;overflow-x:clip;
 padding:calc(12px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) calc(24px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
 button,input,select{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
@@ -40,7 +40,7 @@ h2{font-size:15px;margin:0 0 8px}
 .seg button{flex:1 0 auto;border:0;background:transparent;color:var(--indigo);padding:10px 16px;cursor:pointer;white-space:nowrap;font-size:15px}
 .seg button[aria-pressed="true"]{background:var(--indigo);color:var(--indigo-ink);font-weight:700}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px;margin-bottom:12px}
-.hint{color:var(--muted);font-size:12px;margin:6px 0 0}
+.hint{color:var(--muted);font-size:14px;margin:6px 0 0}
 input[type=text]{width:100%;padding:8px 10px;border-radius:6px;font-size:16px;border:1px solid var(--line);background:var(--bg)}
 select{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px;font-size:16px}
 .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
@@ -49,7 +49,7 @@ select{background:var(--bg);border:1px solid var(--line);border-radius:6px;paddi
 .bt.open{border:2px solid var(--indigo)}
 .bth{display:flex;align-items:center;gap:8px;margin-bottom:6px}
 .bth b{font-size:15px}
-.tag{font-size:12px;border-radius:999px;padding:1px 10px;background:var(--win);white-space:nowrap}
+.tag{font-size:13px;border-radius:999px;padding:1px 10px;background:var(--win);white-space:nowrap}
 .tag.now{background:var(--indigo);color:var(--indigo-ink)}
 .tag.ok{background:transparent;border:1px solid var(--ok);color:var(--ok)}
 .bth .sp{flex:1}
@@ -62,23 +62,37 @@ select{background:var(--bg);border:1px solid var(--line);border-radius:6px;paddi
 .chd .lb{font-weight:800;letter-spacing:.15em;font-size:12px}
 .res{font-size:22px;font-weight:800;line-height:1;min-width:1em;text-align:center}
 .cb{padding:4px 8px 8px}
-.pn{font-weight:700;font-size:15px;overflow-wrap:anywhere;min-height:22px}
+.pn{font-weight:700;font-size:17px;overflow-wrap:anywhere;min-height:22px}
 .pn.none{color:var(--muted);font-weight:400;font-size:13px}
 .cb input{margin:2px 0}
 .slots{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin:6px 0;min-height:36px}
-.slot{width:34px;height:34px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;flex:none}
+.slot{width:36px;height:36px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;flex:none}
 .rd .slot.on{background:var(--red);color:#fff}
 .wh .slot.on{background:var(--ink);color:var(--panel)}
 .fl{font-size:20px;opacity:0;margin-left:2px;line-height:1}.fl.on{opacity:1}
 .xt{font-size:12px;font-weight:700;margin-left:2px}
-.bb{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
-.mb{min-height:44px;border-radius:6px;border:1px solid currentColor;background:transparent;font-weight:700;cursor:pointer;font-size:16px;padding:0}
+.bb{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.cmp{padding:8px 10px}.cmp .bth{margin-bottom:4px}
+.crow{display:grid;grid-template-columns:minmax(0,1fr) 4.2em minmax(0,1fr);gap:6px;align-items:center}
+.chalf{display:flex;align-items:center;gap:6px;min-width:0}.chalf .cn{flex:1 1 auto;min-width:0}.chalf .cm{flex:none}
+.cn{font-weight:700;font-size:16px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-left:8px;border-left:5px solid var(--red)}
+.cn.wh{text-align:right;padding:0 8px 0 0;border-left:0;border-right:5px solid #777}
+.cn.none{color:var(--muted);font-weight:400;font-size:14px}
+.cm{display:flex;gap:3px;align-items:center}
+.cm i{font-style:normal;width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#fff;background:var(--red)}
+.cm.w i{background:var(--ink);color:var(--panel)}.cm b{font-size:12px;color:var(--muted)}
+.cres{font-weight:800;font-size:18px;display:flex;justify-content:center;color:var(--ink)}.cres span{width:1.6em;text-align:center}.cres.pend{color:var(--muted);font-weight:400;font-size:15px}
+.rtitle{display:flex;gap:10px;align-items:center;margin:0 0 12px}.rtitle .tt{flex:1;min-width:0}.rtitle b{display:block;font-size:20px;line-height:1.25;overflow-wrap:anywhere}.rtitle span{color:var(--muted);font-size:14px}
+.ctl.mini .btn{flex:0 1 auto;min-height:36px;font-size:14px}
+.mb{min-height:46px;border-radius:8px;border:2px solid currentColor;background:transparent;font-weight:800;cursor:pointer;font-size:18px;padding:0}
+.mb.fo{min-height:42px;font-size:15px;border-width:1px;font-weight:700}
+.mb.wb{min-height:40px;font-size:13px;border-width:1px;border-style:dashed;font-weight:600;opacity:.85}
 .rd .mb{color:var(--red)}.wh .mb{color:var(--ink)}
-.mb.w2{grid-column:span 2;font-size:13px;line-height:1.05;white-space:normal;padding:2px 4px}
+.mb.w2{grid-column:span 1;line-height:1.05;white-space:normal;padding:2px 4px}
 .mb:disabled{opacity:.3;cursor:default}
 .ctl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
 .ctl .btn{flex:1 1 auto}
-.st{font-size:13px;color:var(--muted);margin-top:6px}
+.st{font-size:14px;color:var(--muted);margin-top:6px}
 .st b{color:var(--ink)}
 .ask{background:var(--sel);border-radius:8px;padding:8px 10px;margin-top:8px}
 /* 団体戦の集計（試合カードと違う、藍の見出しの表） */
@@ -116,7 +130,7 @@ footer{margin-top:20px;color:var(--muted);font-size:12px;line-height:1.6;border-
 .recb b{font-size:16px;overflow-wrap:anywhere}
 .rmeta{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:12px}
 .rsum{color:var(--muted);font-size:13px;overflow-wrap:anywhere}
-.recx{margin:6px 4px 0 0}
+.recx{margin:6px 4px 0 0;border:0;background:transparent;color:var(--muted);font-size:13px;min-height:32px;text-decoration:underline}
 .rec .ask{flex-basis:100%}
 .help p{margin:0 0 8px;font-size:15px}.help ul{margin:0 0 8px;padding-left:20px;font-size:15px}.help li{margin-bottom:4px}
 .inst{border:2px solid var(--indigo);background:var(--win);border-radius:12px;padding:12px 14px;margin:0 0 14px}
@@ -130,6 +144,11 @@ footer{margin-top:20px;color:var(--muted);font-size:12px;line-height:1.6;border-
 .memo textarea{width:100%;min-height:56px;padding:8px 10px;border-radius:6px;border:1px solid var(--line);background:var(--bg);font-size:16px;font-family:inherit;resize:vertical}
 .memov{margin-top:6px;font-size:13px;color:var(--muted);white-space:pre-wrap;overflow-wrap:anywhere}
 .chk{display:flex;gap:6px;align-items:center;margin-top:8px;font-size:14px}.chk input{width:18px;height:18px}
+.rhead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:18px 0 4px;flex-wrap:wrap}
+.fchips{display:flex;border:1px solid var(--indigo);border-radius:6px;overflow:hidden}
+.fchip{border:0;background:transparent;color:var(--indigo);padding:6px 12px;font-size:14px;cursor:pointer;min-height:36px;white-space:nowrap}
+.fchip small{margin-left:5px;font-size:12px;opacity:.8}
+.fchip[aria-pressed="true"]{background:var(--indigo);color:var(--indigo-ink);font-weight:700}
 .topbar{display:flex;gap:8px;align-items:center;margin-bottom:12px}
 .topbar .sp{flex:1}
 .meta input[type=date]{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 8px;font-size:16px}
@@ -161,10 +180,10 @@ order:'オーダー入力（チーム名・選手名）',orderT:'オーダー（
 clear:'消す…',clearT:'何を消しますか？',cScore:'スコアだけ消す（名前は残す）',cRed:'赤チームの名前を消す',cWhite:'白チームの名前を消す',cAll:'すべて消す',cQ:x=>`「${x}」を実行します。よろしいですか？`,cYes:'消す',cNo:'やめる',
 cIndAll:'すべての試合を消す',indN:n=>`第${n}試合`,add:'＋ 次の試合',del:'この試合を削除',delQ:'この試合を削除しますか？',pick:'選ぶ',
 newInd:'＋ 個人戦',newTeam:'＋ 団体戦',recs:'記録',noRecs:'記録はまだありません。上のボタンで新しく作ります。',back:'← 一覧',share:'共有',
-recName:'名前',recPh:'例：12月の練習試合',recDate:'日付',defName:'練習試合',delRec:'削除',delRecQ:'この記録を削除しますか？元に戻せません。',
+recName:'大会名',recPh:'例：12月の練習試合、○○大会',matchName:'試合名',matchPh:n=>`第${n}試合（例：1回戦、準決勝）`,roundPh:'例：1回戦、決勝',recDate:'日付',defName:'練習試合',delRec:'削除',delRecQ:'この記録を削除しますか？元に戻せません。',
 nMatch:(n,d)=>`${n}試合（終了 ${d}）`,shareQ:'どの形で共有しますか？（CSVはExcelなどの表計算用）',pdf:'PDF',img:'画像',making:'作成中…',
 fbT:'共有ファイルの確認',fbImg:'この画面では、共有のメニューを開けません。画像を長押しすると保存できます。',fbPdf:'この画面では、PDFの共有とダウンロードができません。公開版（ホーム画面に追加したもの）では、iPhoneの共有メニューが開きます。上は同じ内容の画像です。',
-madeBy:'Ippon Score（剣道スコア） ・ © 2026 Ippon Labs',helpBtn:'？ 使い方',pvT:'共有する内容の確認',pvHint:'送る前に内容を確かめてください。指で広げると拡大できます。',pvGo:'この内容で共有する',pvBack:'戻って直す',memo:'メモ',memoPh:'例：延長2回。○○の面がよかった',teamMemo:'この団体戦のメモ',shMemo:'メモも共有に含める',csvT:'表計算用（Excelなど）',csvHint:'道場の記録として残すときに使います。1試合を1行にした表（CSV）を書き出し、Excelなどでそのまま開けます。',csvBtn:'表計算用（CSV）で書き出す',csvFrom:'開始日',csvTo:'終了日',csvAll:'日付を空にすると、すべての記録を書き出します。',csvGo:'書き出す',csvNone:'その期間の記録はありません。',updT:'新しい版があります。',updGo:'更新する',inT:'ホーム画面に追加すると、アプリのように使えます',inS:'電波がなくても使えて、記録も消えにくくなります。',inStepsI:['画面の下（iPadは上）の共有ボタン <b><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></b> を押す','出てきたメニューを<b>下にスクロール</b>する','<b>「<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> ホーム画面に追加」</b>を押す'],inStepsA:['右上のメニュー <b>︙</b> を押す','<b>「ホーム画面に追加」</b>（または「アプリをインストール」）を押す'],
+madeBy:'Ippon Score（剣道スコア） ・ © 2026 Ippon Labs',helpBtn:'？ 使い方',fAll:'すべて',sortNote:'日付の新しい順に並んでいます。',noMatchF:'この種類の記録はありません。',editMeta:'大会名・日付',pvT:'共有する内容の確認',pvHint:'送る前に内容を確かめてください。指で広げると拡大できます。',pvGo:'この内容で共有する',pvBack:'戻って直す',memo:'メモ',memoPh:'例：延長2回。○○の面がよかった',teamMemo:'この団体戦のメモ',shMemo:'メモも共有に含める',csvT:'表計算用（Excelなど）',csvHint:'道場の記録として残すときに使います。1試合を1行にした表（CSV）を書き出し、Excelなどでそのまま開けます。',csvBtn:'表計算用（CSV）で書き出す',csvFrom:'開始日',csvTo:'終了日',csvAll:'日付を空にすると、すべての記録を書き出します。',csvGo:'書き出す',csvNone:'その期間の記録はありません。',updT:'新しい版があります。',updGo:'更新する',inT:'ホーム画面に追加すると、アプリのように使えます',inS:'電波がなくても使えて、記録も消えにくくなります。',inStepsI:['画面の下（iPadは上）の共有ボタン <b><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></b> を押す','出てきたメニューを<b>下にスクロール</b>する','<b>「<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> ホーム画面に追加」</b>を押す'],inStepsA:['右上のメニュー <b>︙</b> を押す','<b>「ホーム画面に追加」</b>（または「アプリをインストール」）を押す'],
 iaT:'LINEなどのアプリの中で開いています',iaSi:'<b>Safariで開いてホーム画面に追加すると、オフラインでもアプリのように使えるようになります。</b>',iaS:'<b>ブラウザで開いてホーム画面に追加すると、オフラインでもアプリのように使えるようになります。</b>',iaStepsI:['画面の端にある <b>…</b> などのメニューを押す','<b>「ブラウザで開く」</b>、または<b>「リンクをコピー」</b>などを押す','<b>Safari</b>で開き（コピーした場合は、Safariに貼り付けて開く）、案内に沿ってホーム画面に追加する'],iaStepsA:['画面の端にある <b>︙</b> などのメニューを押す','<b>「ブラウザで開く」</b>、または<b>「リンクをコピー」</b>などを押す','<b>Chrome</b>で開き（コピーした場合は、Chromeに貼り付けて開く）、案内に沿ってホーム画面に追加する'],
 ioT:'一度だけ、Safariで開いてください',ioS:'<b>Safariで開いてホーム画面に追加すると、アプリのように使えます。</b>追加したあとはアイコンから開くだけなので、普段お使いのブラウザはそのままで大丈夫です。',ioSteps:['このページのアドレスをコピーする','<b>Safari</b>を開いて、アドレスを貼り付けて開く','Safariの共有ボタン <b><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></b> → 下にスクロール →「<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> ホーム画面に追加」'],swap:'⇄ 赤と白を入れ替える',copyT:'＋ 同じオーダーでもう1試合',swapped:'赤と白を入れ替えました',ver:v=>`版 ${v}`,autoSave:'✓ 自動で保存されます',helpClose:'← 戻る',bkT:'バックアップ',bkHint:'記録はこのスマホの中だけにあります。機種変更の前や、念のための保存に、すべての記録を1つのファイルに書き出せます。',bkOut:'すべての記録を書き出す',bkIn:'ファイルから読み込む',bkNone:'書き出す記録がありません。',bkDone:(a,b)=>`${a}件の記録を読み込みました。`+(b?`（${b}件はすでにあったので、そのままにしました）`:''),bkErr:'読み込めませんでした。Ippon Scoreで書き出したファイルを選んでください。',bkFb:'この画面ではファイルを保存できません。公開版（ホーム画面に追加したもの）で使ってください。',fbLink:'ご意見・不具合の連絡',offOk:'✓ この端末では、電波がなくても使えます',offIos:'このブラウザでは、電波がないと開けません。Safariから追加してください。',offWait:'オフラインの準備中です。ネットにつないだまま、しばらく開いておいてください。',instT:'ホーム画面に追加して使ってください',instB:'追加すると、電波がなくても使え、記録も消えにくくなります。<br>iPhone：<b>Safari</b>で開き、共有ボタン（□に↑）→「ホーム画面に追加」<br>Android：Chromeのメニュー（︙）→「ホーム画面に追加」',instIosOther:'iPhoneでは、<b>Safari</b>から追加したアイコンだけが電波のない場所でも開けます。ChromeなどSafari以外のブラウザから追加したアイコンは、電波がないと開けません。このページをSafariで開き直してから追加してください。',saveErr:'記録を保存できませんでした。容量がいっぱいの可能性があります。古い記録を共有で保存してから、削除してください。',
 foot:'無料・現状のまま提供・個別のサポートはありません。データはこの端末の中だけに保存されます。ブラウザの履歴を消すと消える場合があるので、大事な結果は共有ボタンで保存してください。<br>Ippon Score ・ © 2026 Ippon Labs<br>大会の運営に使えるアプリも準備中です。'},
@@ -180,10 +199,10 @@ order:'Enter order (team and player names)',orderT:'Order (Sempo first)',teamNam
 clear:'Clear…',clearT:'What do you want to clear?',cScore:'Scores only (keep names)',cRed:'Red team names',cWhite:'White team names',cAll:'Everything',cQ:x=>`Clear "${x}"?`,cYes:'Clear',cNo:'Cancel',
 cIndAll:'All matches',indN:n=>`Match ${n}`,add:'+ Next match',del:'Delete this match',delQ:'Delete this match?',pick:'Choose',
 newInd:'+ Individual',newTeam:'+ Team',recs:'Records',noRecs:'No records yet. Create one with the buttons above.',back:'← List',share:'Share',
-recName:'Name',recPh:'e.g. December practice matches',recDate:'Date',defName:'Practice',delRec:'Delete',delRecQ:'Delete this record? This cannot be undone.',
+recName:'Event',recPh:'e.g. December practice, XX Taikai',matchName:'Match',matchPh:n=>`Match ${n} (e.g. Round 1, Semifinal)`,roundPh:'e.g. Round 1, Final',recDate:'Date',defName:'Practice',delRec:'Delete',delRecQ:'Delete this record? This cannot be undone.',
 nMatch:(n,d)=>`${n} matches (${d} done)`,shareQ:'Share as (CSV is for spreadsheets such as Excel)',pdf:'PDF',img:'Image',making:'Making…',
 fbT:'Shared file preview',fbImg:'The share menu cannot open on this screen. Press and hold the image to save it.',fbPdf:'PDF sharing and downloads do not work on this screen. In the published app (added to the Home Screen), the iPhone share menu opens. Below is the same content as an image.',
-madeBy:'Ippon Score – Kendo Scorekeeper · © 2026 Ippon Labs',helpBtn:'? Help',pvT:'Check before sharing',pvHint:'Check the content before sending. Pinch to zoom in.',pvGo:'Share this',pvBack:'Go back and edit',memo:'Note',memoPh:'e.g. Two extensions. Great men strike',teamMemo:'Notes for this team match',shMemo:'Include notes when sharing',csvT:'For spreadsheets (Excel, etc.)',csvHint:'Useful for keeping dojo records. Saves a table (CSV) with one row per match that opens directly in Excel and similar apps.',csvBtn:'Save as spreadsheet (CSV)',csvFrom:'From',csvTo:'To',csvAll:'Leave the dates empty to include all records.',csvGo:'Save',csvNone:'No records in that period.',updT:'A new version is available.',updGo:'Update',inT:'Add to your Home Screen to use it like an app',inS:'It then works without a signal, and your records are less likely to be erased.',inStepsI:['Tap the Share button <b><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></b> at the bottom (top on iPad)','<b>Scroll down</b> the menu','Tap <b>"<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> Add to Home Screen"</b>'],inStepsA:['Tap the menu <b>⋮</b> at the top right','Tap <b>"Add to Home screen"</b> (or "Install app")'],
+madeBy:'Ippon Score – Kendo Scorekeeper · © 2026 Ippon Labs',helpBtn:'? Help',fAll:'All',sortNote:'Newest first.',noMatchF:'No records of this type.',editMeta:'Event/date',pvT:'Check before sharing',pvHint:'Check the content before sending. Pinch to zoom in.',pvGo:'Share this',pvBack:'Go back and edit',memo:'Note',memoPh:'e.g. Two extensions. Great men strike',teamMemo:'Notes for this team match',shMemo:'Include notes when sharing',csvT:'For spreadsheets (Excel, etc.)',csvHint:'Useful for keeping dojo records. Saves a table (CSV) with one row per match that opens directly in Excel and similar apps.',csvBtn:'Save as spreadsheet (CSV)',csvFrom:'From',csvTo:'To',csvAll:'Leave the dates empty to include all records.',csvGo:'Save',csvNone:'No records in that period.',updT:'A new version is available.',updGo:'Update',inT:'Add to your Home Screen to use it like an app',inS:'It then works without a signal, and your records are less likely to be erased.',inStepsI:['Tap the Share button <b><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></b> at the bottom (top on iPad)','<b>Scroll down</b> the menu','Tap <b>"<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> Add to Home Screen"</b>'],inStepsA:['Tap the menu <b>⋮</b> at the top right','Tap <b>"Add to Home screen"</b> (or "Install app")'],
 iaT:'You opened this inside an app such as LINE',iaSi:'<b>Open it in Safari and add it to the Home Screen to use it like an app, even offline.</b>',iaS:'<b>Open it in your browser and add it to the Home Screen to use it like an app, even offline.</b>',iaStepsI:['Tap the <b>…</b> (or similar) menu at the edge of the screen','Tap <b>"Open in browser"</b>, or <b>"Copy link"</b>','Open it in <b>Safari</b> (paste the link if you copied it) and follow the guide to add it to the Home Screen'],iaStepsA:['Tap the <b>⋮</b> (or similar) menu at the edge of the screen','Tap <b>"Open in browser"</b>, or <b>"Copy link"</b>','Open it in <b>Chrome</b> (paste the link if you copied it) and follow the guide to add it to the Home screen'],
 ioT:'Please open this in Safari, just once',ioS:'<b>Open it in Safari and add it to the Home Screen to use it like an app.</b> After that you just tap the icon, so you can keep using your usual browser for everything else.',ioSteps:['Copy this page’s address','Open <b>Safari</b> and paste the address','Safari Share <b><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></b> → scroll down → "<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> Add to Home Screen"'],swap:'⇄ Swap red and white',copyT:'+ Rematch with same order',swapped:'Swapped red and white',ver:v=>`Version ${v}`,autoSave:'✓ Saved automatically',helpClose:'← Back',bkT:'Backup',bkHint:'Records live only on this phone. Before changing phones, or just to be safe, you can save all records to one file.',bkOut:'Save all records to a file',bkIn:'Load from a file',bkNone:'There are no records to save.',bkDone:(a,b)=>`Loaded ${a} record(s).`+(b?` (${b} already existed and were kept as they are.)`:''),bkErr:'Could not load. Choose a file saved from Ippon Score.',bkFb:'Files cannot be saved on this screen. Use the published app (added to the Home Screen).',fbLink:'Feedback / report a problem',offOk:'✓ Ready to use without a signal on this device',offIos:'This browser cannot open the app without a signal. Add it from Safari.',offWait:'Getting ready for offline use. Keep this open with a connection for a moment.',instT:'Add this app to your Home Screen',instB:'It then works without a signal, and your records are less likely to be erased.<br>iPhone: open in <b>Safari</b>, then Share button (□ with ↑) → "Add to Home Screen"<br>Android: Chrome menu (⋮) → "Add to Home screen"',instIosOther:'On iPhone, only icons added from <b>Safari</b> open without a signal. Icons added from Chrome or other browsers need a connection. Please open this page in Safari, then add it.',saveErr:'Could not save. Storage may be full. Share old records to keep them, then delete them.',
 foot:'Free, provided as is, no individual support. Data stays on this device only and may be lost if you clear browser history, so save important results with the Share button.<br>Ippon Score · © 2026 Ippon Labs<br>A tournament management app is coming soon.'}
@@ -197,9 +216,9 @@ const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 /* 初めて開いたときの言語：スマホの言語の設定が日本語なら日本語、それ以外は英語 */
 function defLang(){try{const l=(navigator.languages&&navigator.languages[0])||navigator.language||'';return /^ja/i.test(l)?'ja':'en';}catch(e){return 'en';}}
-const memoOpen=new Set();let csvOpen=false,csvF='',csvT='';
+const memoOpen=new Set();let metaEdit=false;let csvOpen=false,csvF='',csvT='';
 let S=null,clr=null,shareAsk=false,busy=false,bkMsg='';
-const APP_VERSION='2.3';
+const APP_VERSION='2.4';
 const FEEDBACK_URL='https://forms.gle/UZHUembhzqxV7STN8'; // Googleフォームなどのアドレスを入れると、画面の下に「ご意見」のリンクが出る
 try{S=JSON.parse(localStorage.getItem(KEY));}catch(e){}
 if(!S||!S.recs){
@@ -211,10 +230,10 @@ if(!S||!S.recs){
 }
 S.recs.forEach(r=>{if(r.team)r.team.editor=false;});S.view=null;
 /* 何も入力されていない記録（押し間違いなど）は残さない */
-function bEmpty(b){return !b||(!b.ev.length&&b.wbf==null&&!b.end&&!b.ext&&!b.names.some(Boolean)&&!(b.memo||'').trim());}
+function bEmpty(b){return !b||(!b.ev.length&&b.wbf==null&&!b.end&&!b.ext&&!b.names.some(Boolean)&&!(b.memo||'').trim()&&!(b.title||'').trim());}
 function recEmpty(r){if(!r||(r.name||'').trim())return false;
   if(r.kind==='ind')return r.inds.every(bEmpty);
-  const T=r.team;return !(T.memo||'').trim()&&!T.names.some(Boolean)&&!(T.mem||[]).some(m=>(m||[]).some(Boolean))&&T.bouts.every(bEmpty)&&bEmpty(T.rep);}
+  const T=r.team;return !(T.memo||'').trim()&&!(T.round||'').trim()&&!T.names.some(Boolean)&&!(T.mem||[]).some(m=>(m||[]).some(Boolean))&&T.bouts.every(bEmpty)&&bEmpty(T.rep);}
 S.recs=S.recs.filter(r=>r.id===S.cur||!recEmpty(r));
 if(!S.recs.find(r=>r.id===S.cur))S.cur=null;
 let saveErr=false;
@@ -273,7 +292,7 @@ function colH(b,k,s,open,r){
   const nm=k==='rep'&&mem.length?`<select data-nm="rep:${s}" aria-label="${ph}" style="width:100%"><option value="">${t('pick')}</option>${mem.map(m=>`<option${m===name?' selected':''}>${esc(m)}</option>`).join('')}</select>`
     :(k==='rep'||(k[0]==='i'&&open))?`<input type="text" data-nm="${k}:${s}" value="${esc(name)}" placeholder="${ph}" aria-label="${ph}" list="dlP" autocomplete="off">`
     :`<div class="pn${name?'':' none'}">${name?esc(name):t('noName')}</div>`;
-  const btns=open?`<div class="bb">${['M','K','D','T'].map(x=>`<button class="mb" type="button" data-a="ev" data-k="${k}" data-s="${s}" data-t="${x}"${lock?' disabled':''}>${esc(t('mk')[x])}</button>`).join('')}<button class="mb w2" type="button" data-a="ev" data-k="${k}" data-s="${s}" data-t="F"${lock?' disabled':''}>${t('foul')}</button><button class="mb w2" type="button" data-a="wbf" data-k="${k}" data-s="${s}"${lock?' disabled':''}>${t('wbf')}</button></div>`:'';
+  const btns=open?`<div class="bb">${['M','K','D','T'].map(x=>`<button class="mb" type="button" data-a="ev" data-k="${k}" data-s="${s}" data-t="${x}"${lock?' disabled':''}>${esc(t('mk')[x])}</button>`).join('')}<button class="mb w2 fo" type="button" data-a="ev" data-k="${k}" data-s="${s}" data-t="F"${lock?' disabled':''}>${t('foul')}</button><button class="mb w2 wb" type="button" data-a="wbf" data-k="${k}" data-s="${s}"${lock?' disabled':''}>${t('wbf')}</button></div>`:'';
   return `<div class="col ${rd?'rd':'wh'}"><div class="chd"><span class="lb">${rd?t('red'):t('white')}</span><span class="res">${mark}</span></div><div class="cb">${nm}
 <div class="slots">${slots}<span class="fl${d.fc[s]%2===1?' on':''}">▲</span>${tail?`<span class="xt">${tail}</span>`:''}</div>${btns}</div></div>`;
 }
@@ -282,10 +301,11 @@ function resText(r){if(!r)return'';if(r.w===-1)return t('rDraw');
   const ja=S.lang==='ja';return `${t('winner')}${ja?'：':': '}<b>${r.w===0?t('red'):t('white')}</b>${ja?'（':' ('}${{nihon:t('rNihon'),ippon:t('rIppon'),ext:t('rExt'),hantei:t('rHan'),wbf:t('rWbf')}[r.m]}${ja?'）':')'}`;}
 function boutH(k,title,open,allowDraw){
   const[b,lim]=getB(k),r=res(b,lim);
+  if(title&&!open)return boutRow(k,title,b,r);
   const tag=r?`<span class="tag ok">${t('done')}</span>`:(open?`<span class="tag now">${t('now')}</span>`:'');
   const tb=title?(open?`<button class="btn sm" type="button" data-a="close" data-k="${k}">${t('close')}</button>`:`<button class="btn sm${r?'':' pri'}" type="button" data-a="open" data-k="${k}">${r?t('edit'):t('input')}</button>`):'';
   // 記録の一般的な並び：赤=左、白=右
-  let h=`<div class="bt${open?' open':''}">${title?`<div class="bth"><b>${esc(title)}</b>${tag}<span class="sp"></span>${tb}</div>`:''}<div class="bw">${colH(b,k,0,open,r)}${colH(b,k,1,open,r)}</div>`;
+  let h=`<div class="bt${open?' open':''}">${title?`<div class="bth"><b data-bh="${k}">${esc(title)}</b>${tag}<span class="sp"></span>${tb}</div>`:''}${(open&&k[0]==='i')?`<div class="odr" style="margin:2px 0 8px"><label for="bt_${k}">${t('matchName')}</label><input type="text" id="bt_${k}" data-btitle="${k}" value="${esc(b.title||'')}" placeholder="${esc(t('matchPh')(+k.slice(1)+1))}" autocomplete="off"></div>`:''}<div class="bw">${colH(b,k,0,open,r)}${colH(b,k,1,open,r)}</div>`;
   if(open){
     if(b.end==='tie')h+=`<div class="ask">${t('tieQ')}<div class="ctl">${allowDraw?`<button class="btn" type="button" data-a="draw" data-k="${k}">${t('draw')}</button>`:''}<button class="btn" type="button" data-a="ext" data-k="${k}">${t('ext')}</button><button class="btn" type="button" data-a="han" data-k="${k}">${t('hantei')}</button></div></div>`;
     else if(b.end==='hpick')h+=`<div class="ask">${t('pickQ')}<div class="ctl"><button class="btn" type="button" data-a="hw" data-k="${k}" data-s="0">${t('winR')}</button><button class="btn" type="button" data-a="hw" data-k="${k}" data-s="1">${t('winW')}</button></div></div>`;
@@ -303,6 +323,17 @@ function memoH(k,v,open){
   if(!open)return v.trim()?`<div class="memov">${t('memo')}：${esc(v)}</div>`:'';
   if(!v&&!memoOpen.has(k))return `<button class="linkbtn" type="button" data-a="memoOpen" data-k="${k}">＋ ${t('memo')}</button>`;
   return `<div class="memo"><label for="mm_${k}">${t('memo')}</label><textarea id="mm_${k}" data-memo="${k}" rows="2" placeholder="${esc(t('memoPh'))}">${esc(v)}</textarea></div>`;
+}
+
+function boutRow(k,title,b,r){
+  const d=der(b.ev);
+  const tag=r?`<span class="tag ok">${t('done')}</span>`:'';
+  const btn=`<button class="btn sm${r?'':' pri'}" type="button" data-a="open" data-k="${k}">${r?t('edit'):t('input')}</button>`;
+  const nm=s=>{const n=nameOf(k,s);return `<span class="cn ${s?'wh':'rd'}${n?'':' none'}">${n?esc(n):t('noName')}</span>`;};
+  const mk=s=>`<span class="cm${s?' w':''}">${d.marks[s].map(m=>`<i>${esc(t('mk')[m])}</i>`).join('')}${d.fc[s]%2===1?'<b>▲</b>':''}${tailOf(r,s)?`<b>${tailOf(r,s)}</b>`:''}</span>`;
+  const ox=s=>r?(r.w===-1?'×':(r.w===s?'〇':'×')):'';
+  const mid=r?`<span class="cres"><span>${ox(0)}</span><span>${ox(1)}</span></span>`:`<span class="cres pend">${d.marks[0].length||d.marks[1].length?d.marks[0].length+' - '+d.marks[1].length:'–'}</span>`;
+  return `<div class="bt cmp"><div class="bth"><b>${esc(title)}</b>${tag}<span class="sp"></span>${btn}</div><div class="crow"><div class="chalf">${nm(0)}${mk(0)}</div>${mid}<div class="chalf">${mk(1)}${nm(1)}</div></div>${memoH(k,b.memo,false)}</div>`;
 }
 function clearH(opts){
   if(!clr||clr.startsWith('del'))return `<div class="resetbox"><button class="btn sm" type="button" data-a="clr">${t('clear')}</button></div>`;
@@ -322,7 +353,7 @@ function verdictOf(T,c){return c.st==='done'?t('teamWin')(c.win===0?t('red'):t('
 
 /* ===== 画面：記録の一覧 ===== */
 function recSummary(r){
-  if(r.kind==='team'){const T=r.team,c=teamCalc(T);return `${T.names[0]||t('teamR')} ${c.w[0]} – ${c.w[1]} ${T.names[1]||t('teamW')}`+(c.st==='done'?` ・ ${c.win===0?t('winR'):t('winW')}`:'');}
+  if(r.kind==='team'){const T=r.team,c=teamCalc(T);return (T.round?T.round+'：':'')+`${T.names[0]||t('teamR')} ${c.w[0]} – ${c.w[1]} ${T.names[1]||t('teamW')}`+(c.st==='done'?` ・ ${c.win===0?t('winR'):t('winW')}`:'');}
   return t('nMatch')(r.inds.length,r.inds.filter(b=>res(b,2)).length);
 }
 
@@ -337,11 +368,12 @@ function installBox(){
   return '';
 }
 function renderHome(){
-  const list=S.recs.slice().sort((a,b)=>(b.date||'').localeCompare(a.date||'')||b.created-a.created);
+  const lf=S.listFilter||'all';const list=S.recs.filter(r=>lf==='all'||r.kind===lf).sort((a,b)=>(b.date||'').localeCompare(a.date||'')||b.created-a.created);
+  const chips=S.recs.length?`<div class="fchips" role="group">${[['all',t('fAll')],['ind',t('ind')],['team',t('team')]].map(([v,l])=>`<button type="button" class="fchip" data-a="lf" data-k="${v}" aria-pressed="${lf===v}">${l}<small>${v==='all'?S.recs.length:S.recs.filter(r=>r.kind===v).length}</small></button>`).join('')}</div>`:'';
   const inst=installBox();
   $('#main').innerHTML=inst+`<div class="newg"><button class="btn pri bigbtn" type="button" data-a="new" data-k="ind">${t('newInd')}</button><button class="btn pri bigbtn" type="button" data-a="new" data-k="team">${t('newTeam')}</button></div>
-<h2 style="margin:18px 0 8px">${t('recs')}</h2>`+(list.length?list.map(r=>`<div class="rec"><button class="recb" type="button" data-a="go" data-k="${r.id}"><span class="rmeta"><span class="tag">${r.kind==='team'?t('team'):t('ind')}</span>${esc(r.date||'')}</span><b>${esc(r.name||t('defName'))}</b><span class="rsum">${esc(recSummary(r))}</span></button>
-${clr==='rec:'+r.id?`<div class="ask">${t('delRecQ')}<div class="ctl"><button class="btn warn" type="button" data-a="recDel" data-k="${r.id}">${t('delRec')}</button><button class="btn" type="button" data-a="clrNo">${t('cNo')}</button></div></div>`:`<button class="btn sm recx" type="button" data-a="recAsk" data-k="${r.id}">${t('delRec')}</button>`}</div>`).join(''):`<p class="hint">${t('noRecs')}</p>`)
+<div class="rhead"><h2 style="margin:0">${t('recs')}</h2>${chips}</div><p class="hint" style="margin:0 0 8px">${S.recs.length?t('sortNote'):''}</p>`+(list.length?list.map(r=>`<div class="rec"><button class="recb" type="button" data-a="go" data-k="${r.id}"><span class="rmeta"><span class="tag">${r.kind==='team'?t('team'):t('ind')}</span>${esc(r.date||'')}</span><b>${esc(r.name||t('defName'))}</b><span class="rsum">${esc(recSummary(r))}</span></button>
+${clr==='rec:'+r.id?`<div class="ask">${t('delRecQ')}<div class="ctl"><button class="btn warn" type="button" data-a="recDel" data-k="${r.id}">${t('delRec')}</button><button class="btn" type="button" data-a="clrNo">${t('cNo')}</button></div></div>`:`<button class="btn sm recx" type="button" data-a="recAsk" data-k="${r.id}">${t('delRec')}</button>`}</div>`).join(''):`<p class="hint">${S.recs.length?t('noMatchF'):t('noRecs')}</p>`)
 +`<section class="panel" style="margin-top:18px"><h2>${t('bkT')}</h2><p class="hint" style="margin:0 0 8px">${t('bkHint')}</p>${bkMsg?`<div class="ask" style="margin:0 0 8px">${esc(bkMsg)}</div>`:''}<div class="ctl"><button class="btn" type="button" data-a="bkOut">⇪ ${t('bkOut')}</button><button class="btn" type="button" data-a="bkIn">${t('bkIn')}</button></div><input type="file" id="bkFile" accept=".json,application/json" hidden>
 <h2 style="margin-top:16px">${t('csvT')}</h2><p class="hint" style="margin:0 0 8px">${t('csvHint')}</p>
 ${csvOpen?`<div class="odr"><label for="csvF">${t('csvFrom')}</label><input type="date" id="csvF" value="${esc(csvF)}" style="justify-self:start"></div><div class="odr"><label for="csvT">${t('csvTo')}</label><input type="date" id="csvT" value="${esc(csvT)}" style="justify-self:start"></div><p class="hint" style="margin:0 0 8px">${t('csvAll')}</p><div class="ctl"><button class="btn pri" type="button" data-a="csvGo">⇪ ${t('csvGo')}</button><button class="btn" type="button" data-a="csvToggle">${t('cNo')}</button></div>`:`<div class="ctl"><button class="btn" type="button" data-a="csvToggle">${t('csvBtn')}</button></div>`}</section>`;
@@ -351,7 +383,7 @@ ${csvOpen?`<div class="odr"><label for="csvF">${t('csvFrom')}</label><input type
 function topH(r){
   return `<div class="topbar"><button class="btn" type="button" data-a="home">${t('back')}</button><span class="sp hint" style="margin:0;text-align:center">${t('autoSave')}</span><button class="btn pri" type="button" data-a="shareAsk"${busy?' disabled':''}>${busy?t('making'):'⇪ '+t('share')}</button></div>
 ${shareAsk?`<div class="ask" style="margin:-4px 0 12px"><b>${t('shareQ')}</b><div class="ctl"><button class="btn pri" type="button" data-a="shareGo" data-k="pdf">${t('pdf')}</button><button class="btn pri" type="button" data-a="shareGo" data-k="img">${t('img')}</button><button class="btn pri" type="button" data-a="shareGo" data-k="csv">CSV</button><button class="btn" type="button" data-a="shareNo">${t('cNo')}</button></div></div>`:''}
-<section class="panel meta"><div class="odr"><label for="rn">${t('recName')}</label><input type="text" id="rn" data-meta="name" value="${esc(r.name)}" placeholder="${esc(t('recPh'))}"></div><div class="odr" style="margin:0"><label for="rd">${t('recDate')}</label><input type="date" id="rd" data-meta="date" value="${esc(r.date)}" style="justify-self:start"></div></section>`;
+${(r.name&&!metaEdit)?`<div class="rtitle"><div class="tt"><b>${esc(r.name)}${r.kind==='team'&&r.team.round?`　${esc(r.team.round)}`:''}</b><span>${esc(r.date||'')}　${r.kind==='team'?t('team'):t('ind')}</span></div><button class="btn sm" type="button" data-a="metaEdit" aria-label="edit">✎ ${t('editMeta')}</button></div>`:`<section class="panel meta"><div class="odr"><label for="rn">${t('recName')}</label><input type="text" id="rn" data-meta="name" value="${esc(r.name)}" placeholder="${esc(t('recPh'))}"></div><div class="odr" style="margin:0"><label for="rd">${t('recDate')}</label><input type="date" id="rd" data-meta="date" value="${esc(r.date)}" style="justify-self:start"></div>${r.kind==='team'?`<div class="odr" style="margin:8px 0 0"><label for="rr">${t('matchName')}</label><input type="text" id="rr" data-round="1" value="${esc(r.team.round||'')}" placeholder="${esc(t('roundPh'))}" autocomplete="off"></div>`:''}${r.name?`<div class="ctl"><button class="btn sm" type="button" data-a="metaEdit" style="flex:0 1 auto">${t('doneBtn')}</button></div>`:''}</section>`}`;
 }
 function renderOrder(T){
   const pn=posNames(T.n);
@@ -372,7 +404,7 @@ function teamH(T){
 <table class="stb"><tr><th></th><th>${t('wins')}</th><th>${t('ip')}</th></tr>${tr(0)}${tr(1)}</table>
 <div class="verdict${c.st==='rep'?' go':''}">${esc(verdictOf(T,c))}</div></section>`;
   h+=`<button class="btn bigbtn${empty?' pri':''}" type="button" data-a="odOpen" style="margin:-4px 0 ${empty?'4':'8'}px">✎ ${t('order')}</button>`;
-  if(!empty)h+=`<div class="ctl" style="margin:0 0 14px"><button class="btn" type="button" data-a="swapT">${t('swap')}</button><button class="btn" type="button" data-a="copyT">${t('copyT')}</button></div>`;
+  if(!empty)h+=`<div class="ctl mini" style="margin:0 0 14px"><button class="btn" type="button" data-a="swapT">${t('swap')}</button><button class="btn" type="button" data-a="copyT">${t('copyT')}</button></div>`;
   if(empty)h+=`<p class="hint" style="margin:0 0 14px">${t('noOrder')}</p>`;
   T.bouts.forEach((b,i)=>{h+=boutH(String(i),pn[i],T.open===i,true);});
   const needRep=c.st==='rep'||(c.st==='done'&&c.by===t('byR'));
@@ -380,8 +412,9 @@ function teamH(T){
   h+=`<section class="panel"><h2>${t('teamMemo')}</h2>${memoH('team',T.memo,true)}</section>`;
   return h+clearH([['score',t('cScore')],['red',t('cRed')],['white',t('cWhite')],['all',t('cAll')]]);
 }
+function indTitle(b,i){return (b.title||'').trim()||t('indN')(i+1);}
 function indH(r){
-  return r.inds.map((b,i)=>boutH('i'+i,t('indN')(i+1),r.indOpen===i,true)).join('')
+  return r.inds.map((b,i)=>boutH('i'+i,indTitle(b,i),r.indOpen===i,true)).join('')
     +`<button class="btn pri bigbtn" type="button" data-a="addInd" style="margin:0 0 12px">${t('add')}</button>`+clearH([['score',t('cScore')],['all',t('cIndAll')]]);
 }
 function render(){
@@ -412,7 +445,7 @@ function fit(x,s,w){if(x.measureText(s).width<=w)return s;while(s.length&&x.meas
 function sheetItems(r){
   if(r.kind==='team'){const T=r.team,pn=posNames(T.n),it=T.bouts.map((b,i)=>({k:String(i),title:pn[i],b,lim:2}));
     const c=teamCalc(T);if(c.st==='rep'||c.by===t('byR')||T.rep.ev.length)it.push({k:'rep',title:t('rep'),b:T.rep,lim:1});return it;}
-  return r.inds.map((b,i)=>({k:'i'+i,title:t('indN')(i+1),b,lim:2})).filter(x=>x.b.ev.length||x.b.names.some(Boolean)||x.b.wbf!=null);
+  return r.inds.map((b,i)=>({k:'i'+i,title:indTitle(b,i),b,lim:2})).filter(x=>x.b.ev.length||x.b.names.some(Boolean)||x.b.wbf!=null);
 }
 function drawSheet(r){
   const W=1080,P=48,items=sheetItems(r),BH=176,useMemo=S.shareMemo!==false;
@@ -425,7 +458,7 @@ function drawSheet(r){
   const cv=document.createElement('canvas');cv.width=W;cv.height=H;cv.lang=S.lang;const x=cv.getContext('2d');try{x.lang=S.lang;}catch(e){}
   x.fillStyle=C.bg;x.fillRect(0,0,W,H);x.textBaseline='middle';
   let y=P;
-  x.fillStyle=C.ink;x.font=`700 40px ${FONT}`;x.fillText(fit(x,r.name||t('defName'),W-2*P-260),P,y+22);
+  x.fillStyle=C.ink;x.font=`700 40px ${FONT}`;x.fillText(fit(x,(r.name||t('defName'))+(r.kind==='team'&&r.team.round?'　'+r.team.round:''),W-2*P-260),P,y+22);
   x.font=`400 26px ${FONT}`;x.fillStyle=C.muted;x.textAlign='right';x.fillText((r.date||'')+'　'+(r.kind==='team'?t('team'):t('ind')),W-P,y+22);x.textAlign='left';
   y+=70;x.fillStyle=C.indigo;x.fillRect(P,y,W-2*P,4);y+=40;
   if(r.kind==='team'){const T=r.team,c=teamCalc(T);
@@ -517,8 +550,8 @@ async function exportCsv(only){
   const ja=S.lang==='ja',f=csvF,to=csvT;
   const recs=(only?[only]:S.recs.filter(r=>(!f||(r.date||'')>=f)&&(!to||(r.date||'')<=to))).sort((a,b)=>(a.date||'').localeCompare(b.date||'')||a.created-b.created);
   if(!recs.length){if(!only){bkMsg=t('csvNone');render();}return;}
-  const head=ja?['日付','記録の名前','種類','試合','赤の選手','赤のチーム','白の選手','白のチーム','赤の一本','白の一本','赤の反則','白の反則','勝者','決まり方','メモ']
-              :['Date','Record','Type','Match','Red player','Red team','White player','White team','Red ippon','White ippon','Red hansoku','White hansoku','Winner','Result','Note'];
+  const head=ja?['日付','大会名','種類','試合','赤の選手','赤のチーム','白の選手','白のチーム','赤の一本','白の一本','赤の反則','白の反則','勝者','決まり方','メモ']
+              :['Date','Event','Type','Match','Red player','Red team','White player','White team','Red ippon','White ippon','Red hansoku','White hansoku','Winner','Result','Note'];
   const how=r=>!r?'':r.w===-1?t('rDraw'):{nihon:t('rNihon'),ippon:t('rIppon'),ext:t('rExt'),hantei:t('rHan'),wbf:t('rWbf')}[r.m];
   const who=r=>!r?(ja?'（未）':'(not finished)'):r.w===-1?t('rDraw'):(r.w===0?t('red'):t('white'));
   const rows=[head];
@@ -526,12 +559,12 @@ async function exportCsv(only){
     rows.push([rec.date||'',rec.name||t('defName'),rec.kind==='team'?t('team'):t('ind'),title,nameOfIn(rec,k,0),teams[0],nameOfIn(rec,k,1),teams[1],
       d.marks[0].map(m=>t('mk')[m]).join(''),d.marks[1].map(m=>t('mk')[m]).join(''),d.fc[0],d.fc[1],who(r),how(r),(b.memo||'').trim()]);};
   recs.forEach(rec=>{
-    if(rec.kind==='ind'){rec.inds.forEach((b,i)=>{if(bEmpty(b))return;bout(rec,'i'+i,t('indN')(i+1),b,2,['','']);});return;}
+    if(rec.kind==='ind'){rec.inds.forEach((b,i)=>{if(bEmpty(b))return;bout(rec,'i'+i,indTitle(b,i),b,2,['','']);});return;}
     const T=rec.team,pn=posNames(T.n),tn=[T.names[0]||t('teamR'),T.names[1]||t('teamW')];
-    T.bouts.forEach((b,i)=>bout(rec,String(i),pn[i],b,2,tn));
-    if(!bEmpty(T.rep))bout(rec,'rep',t('rep'),T.rep,1,tn);
+    const rp=T.round?T.round+' ':'';T.bouts.forEach((b,i)=>bout(rec,String(i),rp+pn[i],b,2,tn));
+    if(!bEmpty(T.rep))bout(rec,'rep',rp+t('rep'),T.rep,1,tn);
     const c=teamCalc(T);
-    rows.push([rec.date||'',rec.name||t('defName'),t('team'),t('sumT'),'',tn[0],'',tn[1],'','','','',c.st==='done'?(c.win===0?tn[0]:tn[1]):(ja?'（未）':'(not finished)'),
+    rows.push([rec.date||'',rec.name||t('defName'),t('team'),rp+t('sumT'),'',tn[0],'',tn[1],'','','','',c.st==='done'?(c.win===0?tn[0]:tn[1]):(ja?'（未）':'(not finished)'),
       `${t('wins')} ${c.w[0]}-${c.w[1]} / ${t('ip')} ${c.ip[0]}-${c.ip[1]}`,(T.memo||'').trim()]);
   });
   const text='﻿'+rows.map(r=>r.map(csvCell).join(',')).join('\r\n')+'\r\n';
@@ -552,13 +585,13 @@ async function exportAll(){
 }
 const HELP={
 ja:[['はじめに','<p>Ippon Scoreは、道場の練習試合などのスコアを付けるための無料のアプリです。記録はこのスマホの中だけに保存され、どこにも送られません。</p><p><b>ホーム画面に追加して使ってください。</b>iPhoneはSafariで開き、共有ボタン（□に↑）を押し、メニューを下にスクロールして「＋ ホーム画面に追加」。Androidは、Chromeのメニュー（︙）→「ホーム画面に追加」。追加したアイコンから一度開き、画面の一番下に「✓ この端末では、電波がなくても使えます」と出れば、電波のない場所でも使えます。</p>'],
-['記録を作る','<p>最初の画面の「＋ 個人戦」「＋ 団体戦」で新しい記録を作ります。記録の画面の上で、名前（例：12月の練習試合）と日付を入れます。作った記録は最初の画面に一覧で並び、いつでも開き直せます。</p><p>記録は<b>自動で保存</b>されるので、保存ボタンはありません。何も入力せずに「← 一覧」で戻ると、その記録は残りません（押し間違えたときは、戻るだけで大丈夫です）。</p><p><b>個人戦</b>は、1つの記録の中に何試合でも入れられます。「＋ 次の試合」で試合を足し、選手名を入れてからスコアを付けます。</p><p><b>団体戦</b>は、まず「オーダー入力」で人数（3〜10人）、チーム名、先鋒からの選手名を入れます。同じチーム同士でもう一度対戦するときは「＋ 同じオーダーでもう1試合」で、チーム名と選手名を引き継いだ新しい記録を作れます。</p><p>赤と白を逆に入れてしまったときや、次の試合で赤白が替わるときは「⇄ 赤と白を入れ替える」を押します。名前もスコアも一緒に入れ替わり、もう一度押せば元に戻ります。一度入れた名前は、入力のときに候補として出ます。</p>'],
+['記録を作る','<p>最初の画面の「＋ 個人戦」「＋ 団体戦」で新しい記録を作ります。記録の画面の上で、大会名（例：12月の練習試合、○○大会）と日付を入れます。1つの大会の試合は、1つの記録にまとめると便利です。個人戦は試合ごとに「試合名」（例：1回戦、準決勝）を、団体戦は記録ごとに試合名を付けられます。作った記録は最初の画面に一覧で並び、いつでも開き直せます。</p><p>記録は<b>自動で保存</b>されるので、保存ボタンはありません。何も入力せずに「← 一覧」で戻ると、その記録は残りません（押し間違えたときは、戻るだけで大丈夫です）。</p><p><b>個人戦</b>は、1つの記録の中に何試合でも入れられます。「＋ 次の試合」で試合を足し、選手名を入れてからスコアを付けます。</p><p><b>団体戦</b>は、まず「オーダー入力」で人数（3〜10人）、チーム名、先鋒からの選手名を入れます。同じチーム同士でもう一度対戦するときは「＋ 同じオーダーでもう1試合」で、チーム名と選手名を引き継いだ新しい記録を作れます。</p><p>赤と白を逆に入れてしまったときや、次の試合で赤白が替わるときは「⇄ 赤と白を入れ替える」を押します。名前もスコアも一緒に入れ替わり、もう一度押せば元に戻ります。一度入れた名前は、入力のときに候補として出ます。</p>'],
 ['スコアの付け方','<p>赤が左、白が右です。一本が入ったら、取った選手の側のボタンを押します。</p><ul><li><b>メ・コ・ド・ツ</b>：面・小手・胴・突き。取った順に、左の枠から入ります。</li><li><b>反則</b>：1回目は▲が付きます。2回目で相手に一本（反）が入ります。</li><li><b>不戦勝</b>：相手が棄権したとき、勝った側で押します。それまでの一本は残ります。</li><li><b>時間終了</b>：一本の数に差があれば勝敗が決まります（一本勝ち）。同じなら、引き分け・延長・Hantei（判定）を選びます。延長は、次の一本で決着です。</li><li><b>↶ 1つ戻す</b>：押し間違えたときに、1つずつ戻せます。</li><li><b>＋ メモ</b>：試合ごとに一言メモを残せます（例：延長2回）。団体戦は、全体のメモも書けます。</li></ul><p>二本取った時点で、二本勝ちになります。終わった試合は「修正する」で開き直せます。</p>'],
 ['団体戦の勝敗','<p>勝数（勝った試合の数）が多いチームの勝ちです。同じなら本数（取った一本の数。不戦勝は二本）で決めます。それも同じなら代表戦（一本勝負）が出るので、両チームから代表者を選んで行います。チームの結果は、画面を下にずらしても上に残ります。</p>'],
 ['共有','<p>記録の画面の「⇪ 共有」から、PDF・画像・CSV（Excelなどの表計算用）を選びます。PDFと画像は、送る前に確認の画面で中身を確かめられます。iPhoneの共有メニューが開くので、「ファイルに保存」したり、LINEやメッセージで送ったりできます。電波がない場所でも作れます。</p>'],
 ['バックアップと注意','<p>記録はこのスマホの中だけにあります。ブラウザの履歴やWebサイトのデータを消したり、アプリのアイコンを削除したりすると、記録も消えます。iPhoneでは、Safariで開いた画面とホーム画面のアイコンから開いたアプリとで、記録は別々です。</p><p>道場の記録として残したいときは、最初の画面の「表計算用（CSV）で書き出す」で、期間を選んで1試合1行の表に書き出せます。Excelなどでそのまま開けます。</p><p>大事な記録は共有で保存しておいてください。機種変更の前は、最初の画面の「バックアップ」で、すべての記録を1つのファイルに書き出し、新しいスマホで読み込めます。</p><p>このアプリは無料で、現状のまま提供しています。個別のサポートは行っていません。</p>']],
 en:[['Getting started','<p>Ippon Score is a free app for keeping score in kendo practice matches. Records are stored only on this phone and are never sent anywhere.</p><p><b>Add it to your Home Screen.</b> iPhone: open in Safari, tap Share (□ with ↑), scroll down the menu, and tap "+ Add to Home Screen". Android: Chrome menu (⋮) → "Add to Home screen". Open it once from the icon; when the bottom of the screen says "✓ Ready to use without a signal", it works without a connection.</p>'],
-['Creating a record','<p>On the first screen, tap "+ Individual" or "+ Team". At the top of the record, enter a name (e.g. December practice) and a date. Records are listed on the first screen and can be opened again at any time.</p><p>Records are <b>saved automatically</b>, so there is no Save button. If you go back to the list without entering anything, the record is not kept (if you tapped the wrong button, just go back).</p><p><b>Individual</b>: a record can hold any number of matches. Add one with "+ Next match", enter the names, then keep score.</p><p><b>Team</b>: first use "Enter order" to set the number of players (3–10), team names, and player names from Sempo. For a rematch between the same teams, "+ Rematch with same order" creates a new record with the same names.</p><p>If red and white were entered the wrong way round, or switch for the next match, tap "⇄ Swap red and white". Names and scores swap together; tap again to undo. Names you have entered before appear as suggestions.</p>'],
+['Creating a record','<p>On the first screen, tap "+ Individual" or "+ Team". At the top of the record, enter the event name (e.g. December practice, XX Taikai) and a date. Keep the matches of one event in one record. You can name each individual match (e.g. Round 1, Semifinal), and each team match. Records are listed on the first screen and can be opened again at any time.</p><p>Records are <b>saved automatically</b>, so there is no Save button. If you go back to the list without entering anything, the record is not kept (if you tapped the wrong button, just go back).</p><p><b>Individual</b>: a record can hold any number of matches. Add one with "+ Next match", enter the names, then keep score.</p><p><b>Team</b>: first use "Enter order" to set the number of players (3–10), team names, and player names from Sempo. For a rematch between the same teams, "+ Rematch with same order" creates a new record with the same names.</p><p>If red and white were entered the wrong way round, or switch for the next match, tap "⇄ Swap red and white". Names and scores swap together; tap again to undo. Names you have entered before appear as suggestions.</p>'],
 ['Keeping score','<p>Red is on the left, white on the right. When a point is scored, tap the button on the scorer’s side.</p><ul><li><b>M, K, D, T</b>: men, kote, do, tsuki. Points fill the boxes from the left in the order they are scored.</li><li><b>Hansoku</b>: the first gives ▲. The second gives the opponent an ippon (H).</li><li><b>Win by forfeit</b>: tap on the winner’s side when the opponent does not appear or withdraws. Points already scored stay.</li><li><b>Time up</b>: if ippon counts differ, the winner is set (1 ippon). If equal, choose Draw, Encho (extension) or Hantei. Encho ends with the next ippon.</li><li><b>↶ Undo</b>: undo one step at a time.</li><li><b>+ Note</b>: add a short note to each match (e.g. two extensions). Team matches also have a note for the whole match.</li></ul><p>Two ippon win the match. Finished matches can be reopened with "Edit".</p>'],
 ['Team results','<p>The team with more wins wins. If equal, the team with more ippon wins (a forfeit counts as two). If still equal, a Daihyo bout (one ippon) appears; choose a representative from each team. The team result stays at the top while you scroll.</p>'],
 ['Sharing','<p>In a record, tap "⇪ Share" and choose PDF, Image or CSV (for spreadsheets such as Excel). For PDF and Image, a preview lets you check the content before sending. The phone’s share menu opens, so you can save to Files or send by message. This works without a signal.</p>'],
@@ -583,6 +616,8 @@ function swapCore(b){b.ev=(b.ev||[]).map(e=>({s:1-e.s,t:e.t}));if(b.wbf!=null)b.
 function swapB(b){swapCore(b);b.hist=(b.hist||[]).map(j=>{try{const o=JSON.parse(j);swapCore(o);return JSON.stringify(o);}catch(e){return j;}});}
 function swapTeam(T){T.names=[T.names[1]||'',T.names[0]||''];T.mem=[(T.mem[1]||[]).slice(),(T.mem[0]||[]).slice()];T.bouts.forEach(swapB);swapB(T.rep);}
 function act(a,k,s,tp){
+  if(a==='lf'){S.listFilter=k;render();return;}
+  if(a==='metaEdit'){metaEdit=!metaEdit;render();if(metaEdit){const f=$('#rn');if(f)f.focus();}return;}
   if(a==='memoOpen'){memoOpen.add(k);render();const f=document.querySelector(`[data-memo="${k}"]`);if(f)f.focus();return;}
   if(a==='csvToggle'){csvOpen=!csvOpen;bkMsg='';render();return;}
   if(a==='csvGo'){csvF=($('#csvF')||{}).value||'';csvT=($('#csvT')||{}).value||'';exportCsv();return;}
@@ -596,7 +631,7 @@ function act(a,k,s,tp){
   if(a==='new'){const r={id:uid(),kind:k,name:'',date:today(),created:Date.now()};if(k==='team')Object.assign(r,{team:newTeam(5)});else Object.assign(r,{inds:[nb()],indOpen:0});
     if(k==='team')r.team.editor=true;S.recs.push(r);S.cur=r.id;clr=null;render();window.scrollTo(0,0);return;}
   if(a==='go'){S.cur=k;clr=null;shareAsk=false;render();window.scrollTo(0,0);return;}
-  if(a==='home'){const cr=R();if(recEmpty(cr))S.recs=S.recs.filter(x=>x!==cr);S.view=null;S.cur=null;clr=null;shareAsk=false;render();window.scrollTo(0,0);return;}
+  if(a==='home'){metaEdit=false;const cr=R();if(recEmpty(cr))S.recs=S.recs.filter(x=>x!==cr);S.view=null;S.cur=null;clr=null;shareAsk=false;render();window.scrollTo(0,0);return;}
   if(a==='recAsk'){clr='rec:'+k;render();return;}
   if(a==='recDel'){S.recs=S.recs.filter(r=>r.id!==k);clr=null;render();return;}
   if(a==='shareAsk'){shareAsk=!shareAsk;render();return;}
@@ -636,6 +671,8 @@ function act(a,k,s,tp){
 document.addEventListener('click',e=>{const el=e.target.closest('[data-a]');if(!el)return;act(el.dataset.a,el.dataset.k,el.dataset.s,el.dataset.t);});
 document.addEventListener('input',e=>{const el=e.target,r=R();if(!r)return;
   if(el.dataset.meta){r[el.dataset.meta]=el.value;save();}
+  else if(el.dataset.btitle){const k=el.dataset.btitle;getB(k)[0].title=el.value;save();const h=document.querySelector(`[data-bh="${k}"]`);if(h)h.textContent=el.value.trim()||t('indN')(+k.slice(1)+1);}
+  else if(el.dataset.round!=null){r.team.round=el.value;save();}
   else if(el.dataset.memo){if(el.dataset.memo==='team')r.team.memo=el.value;else getB(el.dataset.memo)[0].memo=el.value;save();}
   else if(el.dataset.nm){const[k,s]=el.dataset.nm.split(':');getB(k)[0].names[+s]=el.value;save();}
   else if(el.dataset.tn!=null){r.team.names[+el.dataset.tn]=el.value;save();}
